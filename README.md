@@ -99,9 +99,9 @@ Full SQL reproduction requires authorized source data, the appropriate loading w
 
 ![Interactive Consumer Lending Portfolio Risk Dashboard](images/dashboard_preview.png)
 
-[View dashboard file](dashboard/Portfolio_Risk_Dashboard.html) — download the HTML file and open it in a browser for interactive exploration.
+**[View Live Interactive Dashboard](https://imlamne.github.io/consumer-lending-portfolio-risk-analytics/dashboard/Portfolio_Risk_Dashboard.html)** | [Download HTML](dashboard/Portfolio_Risk_Dashboard.html)
 
-The dashboard connects portfolio performance monitoring, growth opportunity assessment, delinquency evolution and intervention priorities within an integrated management decision framework.
+Explore portfolio performance, growth opportunities, risk concentration, delinquency migration and intervention priorities within an integrated management decision framework.
 
 **GROW · MAINTAIN · OPTIMIZE · RESTRICT**
 
