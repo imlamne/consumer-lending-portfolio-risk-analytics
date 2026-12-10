@@ -4,6 +4,11 @@
 
 `SQL Server` · `T-SQL` · `Python` · `Credit Risk Analytics` · `Decision Intelligence`
 
+**Author: Nguyen Thanh Lam**
+Data Analyst | Credit Risk & Portfolio Management | Decision Intelligence
+
+[GitHub](https://github.com/imlamne) · [Portfolio](https://thanhlamnguyen-portfolio.vercel.app)
+
 [Project Introduction](#01-project-introduction) · [Project Navigation](#02-project-navigation) · [Project Showcase](#03-project-showcase)
 
 ## 01. Project Introduction
@@ -91,9 +96,9 @@ Full SQL reproduction requires authorized source data, the appropriate loading w
 
 ### Interactive Portfolio Risk Dashboard
 
-![Interactive Consumer Lending Portfolio Risk Dashboard](images/dashboard_preview_1600x900.png)
+![Interactive Consumer Lending Portfolio Risk Dashboard](images/dashboard_preview.png)
 
-[View dashboard file](dashboard/Portfolio_Risk_Intelligence_V25_Standalone.html) — download the HTML file and open it in a browser for interactive exploration.
+[View dashboard file](dashboard/Portfolio_Risk_Intelligence.html) — download the HTML file and open it in a browser for interactive exploration.
 
 The dashboard connects portfolio performance monitoring, growth opportunity assessment, delinquency evolution and intervention priorities within an integrated management decision framework.
 
@@ -129,9 +134,3 @@ Future development includes AI-assisted portfolio analytics, comparative product
 Dataset use and distribution remain subject to the applicable source terms. Publication of data-derived findings and related artifacts requires separate rights clearance.
 
 ---
-
-**Author: Nguyen Thanh Lam**
-
-Data Analyst | Credit Risk & Portfolio Management | Decision Intelligence
-
-[GitHub](https://github.com/imlamne) · [Portfolio](https://thanhlamnguyen-portfolio.vercel.app)
