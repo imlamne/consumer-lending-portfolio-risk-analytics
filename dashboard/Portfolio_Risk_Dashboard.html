@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Evidence-led consumer lending portfolio risk dashboard using approved internal analytical outputs.">
+  <title>Portfolio Risk Intelligence</title>
+  <link rel="icon" href="data:,">
+  
+  
+<meta name="standalone-export" content="Self-contained internal review build; generated from approved local aggregates"><style>
+
+*{box-sizing:border-box}body{margin:0;font:13px/1.3 'Segoe UI',Arial,sans-serif;color:#25254e;background:radial-gradient(ellipse at 95% 0,#c9b6f8,transparent 45%),radial-gradient(ellipse at 0 100%,#a8bff7,transparent 45%),#e1e5fa}main{width:calc(100% - 24px);max-width:1896px;margin:12px auto;padding:14px 18px 10px;border:1px solid white;border-radius:24px;background:#f5f5fdeb;box-shadow:0 12px 40px #34348a25;display:flex;flex-direction:column;gap:9px;min-height:0}header{display:flex;justify-content:space-between;align-items:center;padding:0 4px}h1{font-size:26px;letter-spacing:-.9px;margin:0}header p{margin:2px 0;font-size:11px;color:#77729b}button,select{font:inherit;color:#5142b8;border:1px solid #dcd8f4;background:#f5f2ff;border-radius:8px;padding:5px 9px;cursor:pointer}button:hover,button:focus-visible{background:#e8e3fa}.status{font-size:10px;color:#7765a5;margin-right:10px}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.kpi,.card{border:1px solid #dadcf4;border-radius:16px;background:#fff;box-shadow:0 4px 12px #45428413;min-width:0;min-height:0}.kpi{padding:9px 15px;background:linear-gradient(115deg,#fff 55%,#efecff);position:relative;overflow:hidden}.kpi:nth-child(2){background:linear-gradient(115deg,#fff 55%,#e7ecff)}.kpi:nth-child(3),.kpi:nth-child(4){background:linear-gradient(115deg,#fff 55%,#fce8f0)}.kpi strong{display:block;font-size:29px;letter-spacing:-.8px;color:#4942b8}.kpi:nth-child(n+3) strong{color:#c53770}.kpi small,.kpi span{font-size:11px;color:#676587}.grid{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));grid-template-rows:minmax(0,.88fr) minmax(0,1.12fr);gap:9px;flex:1;min-height:0}.card{padding:10px 12px 7px;display:flex;flex-direction:column;overflow:hidden}.card h2{font-size:14px;letter-spacing:-.15px;margin:0;font-weight:650}.sub{font-size:10px;color:#77798e;margin:2px 0 3px}.head{display:flex;align-items:center;justify-content:space-between;gap:6px}.head select{font-size:10px;padding:3px 5px}.chart{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}.chart svg{display:block;width:100%;height:100%;min-height:0;overflow:visible}.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 10px;font-size:10px;color:#62657b;line-height:1.3;margin:3px 0}.legend span{display:inline-flex;align-items:center;gap:4px;cursor:default}.legend i{height:8px;width:8px;border-radius:2px;display:inline-block}.foot{font-size:9.5px;color:#74758e;text-align:center;margin:2px 0}.a{grid-column:span 4}.b{grid-column:span 5}.c{grid-column:span 6}.d{grid-column:span 9}.e{grid-column:span 7}.f{grid-column:span 8}.g{grid-column:span 9}.split{display:grid;grid-template-columns:1fr 1fr;gap:8px;flex:1;min-height:0}.split>div{min-width:0;min-height:0;display:flex;flex-direction:column}.split h3{font-size:11px;margin:4px 0 0;color:#65627e;font-weight:600;text-align:center}.footer{font-size:10px;color:#676587;display:flex;justify-content:space-between;gap:8px}.tip{position:fixed;z-index:999;display:none;background:#252740;color:white;border-radius:9px;padding:11px;min-width:190px;max-width:330px;pointer-events:none;box-shadow:0 5px 20px #25274044;font-size:11px}.tip b{display:block;font-size:12px;margin-bottom:5px}.tip div{display:flex;justify-content:space-between;gap:14px;line-height:1.8}.tip span{color:#c5c7da}.interactive{cursor:pointer}.interactive:hover{filter:brightness(1.08)}dialog{border:1px solid #d5d0f0;border-radius:20px;color:#25254e;padding:20px;max-width:1000px;width:90vw;max-height:90vh;box-shadow:0 10px 40px #25274044}dialog::backdrop{background:#25274066}.extension{margin:15px 0;padding:10px;border:1px solid #e6e3f5;border-radius:12px}.extension svg{width:100%;max-height:400px}.extension h3{margin:0 0 8px}.extgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.extgrid article{padding:12px;border:1px solid #ddd9f2;border-radius:12px}.extgrid h3{margin:0 0 5px}.extgrid input{width:100%;accent-color:#4942b8}dialog p{color:#64647e;font-size:12px}dialog table{border-collapse:collapse;width:100%;font-size:12px}dialog td,dialog th{padding:5px;border-bottom:1px solid #e8e6f4;text-align:left}@media(min-width:1200px){main{height:calc(100vh - 24px);min-height:700px;max-height:1060px}}@media(max-width:1199px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}.card{grid-column:auto;min-height:300px}.d,.g{grid-column:span 2}.chart{min-height:220px}.kpis{grid-template-columns:repeat(2,1fr)}}@media(max-width:650px){main{padding:10px}.grid{display:flex;flex-direction:column}.card{min-height:300px}.split{grid-template-columns:1fr}.d{min-height:550px}.footer{display:block}.extgrid{display:block}h1{font-size:20px}.status{display:none}}
+.tabs{display:flex;gap:7px;flex-wrap:wrap;border-bottom:1px solid #e6e3f5;padding:8px 0;margin-bottom:12px}.tabs .selected{background:#4942b8;color:white}.tab h3{margin:10px 0}.labkpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:12px 0}.labkpis>div{border:1px solid #e1def3;border-radius:12px;padding:12px;background:#f7f6ff}.labkpis strong{display:block;font-size:23px;color:#4942b8}.labkpis small{display:block;color:#676587}.labchart svg{width:100%;max-height:240px}.metricbar{display:grid;grid-template-columns:90px 1fr 85px;gap:8px;align-items:center;margin:8px 0}.metricbar i{height:16px;border-radius:4px}.explorerbar{display:flex;height:28px;overflow:hidden;border-radius:6px;margin:6px 0 12px}.explorerbar span{display:flex;align-items:center;justify-content:center;color:white;font-size:11px;min-width:0;overflow:hidden}.tab input{width:100%;accent-color:#4942b8}.tab[hidden]{display:none}.tab details{margin:12px 0}.tab summary{cursor:pointer;color:#4942b8}.tab .rowbar{display:grid;grid-template-columns:120px 1fr 65px;align-items:center;gap:10px;margin:9px 0}.tab .rowbar i{height:19px;border-radius:4px}.scope-note{color:#676587;font-size:11px}dialog .head h2{margin:0}dialog .head p{margin:3px 0}dialog{overflow:auto} 
+.source-links{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0}.source-links a{color:#4942b8;text-decoration:underline;text-underline-offset:2px}.explorebar-row{display:grid;grid-template-columns:minmax(110px,170px) 1fr 56px;gap:8px;align-items:center;margin:6px 0}.exploretrack{height:12px;background:#f0eff8;border-radius:4px;overflow:hidden}.exploretrack i{display:block;height:100%;background:#d13f77;border-radius:4px}.interactive:focus-visible{outline:3px solid #2788e3;outline-offset:2px}.error{height:auto;max-width:720px;margin:8vh auto;background:white;padding:28px;border-radius:16px}.error p{font-size:15px}.card svg text{font-family:'Segoe UI',Arial,sans-serif}.tab table th{position:sticky;top:0;background:#f6f4ff}.tab table{display:block;overflow:auto;max-height:420px}.tab td,.tab th{white-space:nowrap}.tab .rowbar{grid-template-columns:minmax(110px,160px) 1fr minmax(100px,170px)}@media(max-width:700px){.explorebar-row{grid-template-columns:minmax(100px,130px) 1fr 45px}.tab .rowbar{grid-template-columns:minmax(85px,110px) 1fr minmax(90px,125px);gap:5px}.source-links{display:grid;grid-template-columns:1fr 1fr}}
+
+/* Task 05 owner-directed two-row desktop canvas. */
+@media(min-width:1200px){
+  body{min-height:0}
+  main{height:calc(100vh - 20px);min-height:0;max-height:none;margin:10px auto;padding:11px 14px 8px;gap:7px}
+  header{min-height:42px}
+  .kpis{flex:0 0 72px;gap:8px}
+  .kpi{padding:7px 12px}
+  .kpi strong{font-size:26px}
+  .grid{flex:1;min-height:0;grid-template-rows:minmax(0,.41fr) minmax(0,.59fr);gap:7px;align-content:stretch}
+  .grid .card{min-height:0;padding:8px 9px 6px}
+  .grid .card.a,.grid .card.b{grid-column:span 4}
+  .grid .card.c,.grid .card.d{grid-column:span 8}
+  .grid .card.e,.grid .card.f,.grid .card.h,.grid .card.g{grid-column:span 6}
+  .grid .card.e{grid-row:2}
+  .grid .card.f{grid-row:2}
+  .grid .card.h{grid-row:2}
+  .grid .card.g{grid-row:2}
+  .grid .card h2{font-size:13px}
+  .grid .sub{font-size:9px;line-height:1.2}
+  .grid .foot{font-size:8.5px}
+  .grid .legend{font-size:9px;gap:3px 7px;margin:2px 0}
+  .risk-stack{flex:1;min-height:0;display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:2px}
+  .risk-panel{min-height:0;display:flex;flex-direction:column}
+  .risk-panel h3{font-size:9px;line-height:1;margin:1px 0;color:#65627e;font-weight:600}
+  .risk-panel .chart{min-height:0}
+  .risk-panel .foot{margin:0}
+  .footer{font-size:8px;line-height:1.1;min-height:12px}
+}
+@media(min-width:1200px) and (max-height:700px){
+  main{height:auto;min-height:calc(100vh - 20px)}
+  .grid{flex:none;grid-template-rows:minmax(235px,auto) minmax(280px,auto)}
+}
+@media(max-width:1199px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}.card{grid-column:auto;min-height:300px}.d,.g{grid-column:span 2}.chart{min-height:180px}.kpis{grid-template-columns:repeat(2,1fr)}.risk-stack{display:grid;grid-template-rows:minmax(180px,1fr) minmax(180px,1fr);gap:4px}.risk-panel{min-height:0;display:flex;flex-direction:column}.risk-panel .chart{flex:1;min-height:0}}
+@media(max-width:650px){main{padding:10px}.grid{display:flex;flex-direction:column}.card{min-height:300px}.risk-stack{grid-template-rows:minmax(180px,1fr) minmax(180px,1fr)}.d{min-height:550px}.footer{display:block}.extgrid{display:block}h1{font-size:20px}.status{display:none}}
+
+</style></head>
+<body>
+<main>
+  <header>
+    <div><h1>Portfolio Risk Intelligence</h1><p>Consumer lending · All observed history</p></div>
+    <div><button id="explore">Segment explorer ↗</button> <button id="more">Advanced analysis ↗</button></div>
+  </header>
+  <div class="kpis">
+    <div class="kpi"><span>Total applications</span><strong id="kpiApplications"></strong><small id="kpiApplicationsDetail"></small></div>
+    <div class="kpi"><span>Approval rate</span><strong id="kpiApprovalRate"></strong><small id="kpiApprovalDetail"></small></div>
+    <div class="kpi"><span>Cancellation rate</span><strong id="kpiCancellationRate"></strong><small id="kpiCancellationDetail"></small></div>
+    <div class="kpi"><span>DPD90+ rate</span><strong id="kpiDpd90Rate"></strong><small id="kpiDpd90Detail"></small></div>
+  </div>
+  <div class="grid">
+    <section class="card a"><h2>Application outcomes</h2><div class="sub">All observed application records · disposition mix</div><div class="chart" id="out"></div><div class="legend" id="outleg"></div></section>
+    <section class="card b"><h2>Cancellations by product</h2><div class="sub" id="cancelSub"></div><div class="chart" id="cancel"></div><div class="legend" id="cancelleg"></div></section>
+    <section class="card c"><h2>Cash cancellation hotspots</h2><div class="sub" id="cashCancelSub"></div><div class="chart" id="combo"></div><div class="legend"><span><i style="background:#2788e3"></i>Canceled count</span><span><i style="background:#d13f77"></i>Cancellation rate</span><span id="cashAverageLegend"></span></div></section>
+    <section class="card d"><h2>Portfolio mix vs. risk mix</h2><div class="sub">Linked Active Consumer / Cash loan-month snapshots</div><div class="split"><div><h3>Active snapshots</h3><div class="chart" id="mix1"></div></div><div><h3>DPD90+ snapshots</h3><div class="chart" id="mix2"></div></div></div><div class="legend" id="mixleg"></div><div class="foot" id="mixFoot"></div></section>
+    <section class="card e"><h2>Consumer risk hotspots</h2><div class="sub" id="consumerRiskSub"></div><div class="risk-stack"><div class="risk-panel"><h3>DPD90+ concentration</h3><div class="chart" id="pareto"></div></div><div class="risk-panel"><h3>DPD90+ rate · sorted for display</h3><div class="chart" id="riskrate"></div><div class="foot" id="portfolioAverage"></div></div></div><div class="foot">Descriptive point estimates; no uncertainty intervals. Ordering is not inferential ranking.</div></section>
+    <section class="card f"><h2>Risk concentration by severity</h2><div class="sub">Consumer / Country-wide and Consumer / Stone · nested delinquency thresholds</div><div class="chart" id="severity"></div><div class="legend" id="sevleg"></div></section>
+    <section class="card h"><h2>Historical delinquency migration</h2><div class="sub">Observed adjacent loan-month outcomes · exact released transition counts</div><div class="chart" id="migration"></div><div class="legend" id="migleg"></div></section>
+    <section class="card g"><div class="head"><h2>Opportunity &amp; risk matrix</h2><select id="mode" aria-label="Matrix scope"><option value="all">All segments</option><option value="Cash loans">Cash loans</option><option value="Consumer loans">Consumer loans</option><option value="product">By product</option></select></div><div class="sub" id="matrixSub"></div><div class="chart" id="matrix"></div><div class="legend"><span><i style="background:#4942b8;border-radius:50%"></i>Cash loans</span><span><i style="background:#24a88b;border-radius:50%"></i>Consumer loans</span><span>Bubble area = applications</span></div><div class="foot" id="matrixFoot"></div></section>
+  </div>
+  <div class="footer"><span>Historical data · Application outcomes ≠ funded loans · DPD90+ ≠ regulatory NPL</span><span>Evidence shown within approved internal release boundaries</span></div>
+</main>
+<div class="tip" id="tip" role="status" aria-live="polite"></div>
+
+<dialog id="advanced">
+  <div class="head"><div><h2>Advanced analysis</h2><p>Inspect supporting evidence, assumptions and scope</p></div><button id="close">Close ×</button></div>
+  <nav class="tabs" aria-label="Advanced analysis"><button data-tab="transition" class="selected">Transition explorer</button><button data-tab="scenario">Risk scenario lab</button><button data-tab="sensitivity">Mix sensitivity</button><button data-tab="evidence">Evidence &amp; scope</button></nav>
+  <section class="tab" id="transition"><div class="head"><h3>Historical next-month outcomes</h3><select id="origin" aria-label="Starting DPD"></select></div><div id="transitionchart"></div><p id="transitionbasis"></p><p>Eligible adjacent-month pairs · Active origin → Active or Completed · Portfolio-wide; segment filters do not apply.</p><details><summary>Full migration matrix (%)</summary><div id="matrixtable"></div></details><p>Exact transition counts and conditional rates. Completed is a separate observed status, not cure. Pairs are not unique loans.</p></section>
+  <section class="tab" id="scenario" hidden><h3>Conditional state scenario</h3><div class="labkpis"><div><small>Starting population</small><strong id="scenarioSeed"></strong><small id="scenarioCoverage"></small></div><div><small>Step 6 · Completed</small><strong id="scenarioCompleted"></strong><small>Absorbing only as an assumption</small></div></div><div id="scenarioChart" class="labchart"></div><p id="scenarioGuardrail"></p><h3>Holdout model validation · Brier score (lower is better)</h3><div id="brierMarkov" class="metricbar"></div><div id="brierPersistence" class="metricbar"></div><p id="markovEvidence"></p></section>
+  <section class="tab" id="sensitivity" hidden><h3>Snapshot mix sensitivity</h3><div class="labkpis"><div><small>Baseline M12 DPD90+</small><strong id="sensitivityBase"></strong></div><div><small>Scenario M12 DPD90+</small><strong id="simrate"></strong></div></div><div id="mixsim"></div><p id="simdetail"></p><label for="shift">Snapshot-weight shift: Consumer / Stone → Cash / Credit and cash offices</label><input id="shift" type="range" aria-label="Snapshot-weight sensitivity in percentage points"><p>Fixed segment rates and total snapshot count. Composition arithmetic only; not lending allocation, economic optimization or policy impact.</p></section>
+  <section class="tab" id="evidence" hidden><h3>Cash cancellation channel detail</h3><div id="cashdetail"></div><h3>Scope and limitations</h3><p>Cancellation uses all application records. Risk uses linked Active Consumer/Cash snapshots; coverage and repeated observations differ. Consumer channels without released risk observations are listed separately; no zero risk is imputed. XNA and original channel labels are retained. These visuals prioritize investigation, not policy action.</p><h3>Time scope</h3><p>All observed history. Relative MONTHS_BALANCE and DAYS_DECISION are not calendar dates. No date or relative-period filter is enabled.</p><h3>Source extracts and release</h3><p id="sourceEvidence"></p><div id="sourceLinks" class="source-links"></div><p id="releaseEvidence"></p></section>
+</dialog>
+
+<dialog id="explorer"><div class="head"><div><h2>Segment explorer</h2><p>Local filters · Main dashboard remains portfolio-wide</p></div><button id="exploreclose">Close ×</button></div><div class="head"><label>Product <select id="ep"><option>All</option><option>Cash loans</option><option>Consumer loans</option></select></label><label>Channel <select id="ec"></select></label></div><div id="explorekpi" class="labkpis"></div><div id="explorechart"></div><div id="exploretable"></div><p id="explorerNote"></p></dialog>
+<script>
+"use strict";
+
+const COLORS = { indigo: "#4942b8", teal: "#24a88b", amber: "#e7a33e", rose: "#d13f77", blue: "#2788e3", gray: "#bfc5d8", navy: "#343b61", slate: "#77798e" };
+const NS = "http://www.w3.org/2000/svg";
+const $ = (id) => document.getElementById(id);
+const fmt = (n) => Number(n).toLocaleString("en-US", { maximumFractionDigits: 0 });
+const pct = (n, digits = 2) => `${(Number(n) * 100).toFixed(digits)}%`;
+const signed = (n, digits = 2) => `${Number(n).toFixed(digits)}%`;
+let dataContext = null;
+
+function failView(message) {
+  document.body.innerHTML = `<main class="error"><h1>Evidence unavailable</h1><p>${message}</p><p>Dashboard rendering stopped because a required release or reconciliation check did not pass.</p></main>`;
+}
+
+function svgNode(tag, attrs = {}, text) {
+  const el = document.createElementNS(NS, tag);
+  Object.entries(attrs).forEach(([key, value]) => el.setAttribute(key, value));
+  if (text !== undefined) el.textContent = text;
+  return el;
+}
+function svgHost(id, width, height, label) {
+  const host = $(id); host.replaceChildren();
+  const svg = svgNode("svg", { viewBox: `0 0 ${width} ${height}`, role: "img", "aria-label": label || id });
+  host.append(svg); return svg;
+}
+function text(svg, x, y, value, attrs = {}) {
+  svg.append(svgNode("text", { x, y, fill: "#353655", "font-size": 10, "text-anchor": "middle", ...attrs }, String(value)));
+}
+function line(svg, x1, y1, x2, y2, attrs = {}) {
+  svg.append(svgNode("line", { x1, y1, x2, y2, stroke: "#e8e9f3", ...attrs }));
+}
+function rect(svg, x, y, width, height, fill, rx = 0) {
+  const el = svgNode("rect", { x, y, width: Math.max(0, width), height: Math.max(0, height), fill, rx });
+  svg.append(el); return el;
+}
+function attachTooltip(el, title, rows) {
+  const tip = $("tip"); el.classList.add("interactive"); el.setAttribute("tabindex", "0");
+  el.setAttribute("aria-label", `${title}. ${rows.map(([k, v]) => `${k}: ${v}`).join(". ")}`);
+  const show = (event) => {
+    tip.replaceChildren(); const heading = document.createElement("b"); heading.textContent = title; tip.append(heading);
+    rows.forEach(([key, value]) => { const row = document.createElement("div"), k = document.createElement("span"), v = document.createElement("strong"); k.textContent = key; v.textContent = String(value); row.append(k, v); tip.append(row); });
+    tip.style.display = "block";
+    const box = el.getBoundingClientRect(), x = event.clientX || box.right, y = event.clientY || box.top;
+    tip.style.left = `${Math.max(5, Math.min(x + 12, innerWidth - tip.offsetWidth - 5))}px`;
+    tip.style.top = `${Math.max(5, Math.min(y + 12, innerHeight - tip.offsetHeight - 5))}px`;
+  };
+  el.__showTooltip = show;
+  ["pointermove", "click", "focus"].forEach((type) => el.addEventListener(type, show));
+  ["pointerleave", "blur"].forEach((type) => el.addEventListener(type, () => { tip.style.display = "none"; }));
+}
+function legend(id, items) {
+  const host = $(id); host.replaceChildren();
+  items.forEach(([label, color, detail]) => {
+    const span = document.createElement("span"), swatch = document.createElement("i"); swatch.style.background = color; span.append(swatch, document.createTextNode(label)); host.append(span);
+    if (detail) attachTooltip(span, label, detail);
+  });
+}
+function donut(id, items, center, subtitle, centerColor) {
+  const svg = svgHost(id, 240, 190, `${subtitle} composition`), total = items.reduce((sum, item) => sum + Number(item.value), 0);
+  const activeItems = items.filter((item) => Number(item.value) > 0);
+  const base = activeItems.at(-1);
+  if (total > 0 && base) {
+    // A full last-category ring sits below the filled annular sectors. Shared
+    // radial boundaries therefore cannot expose the white page background.
+    const baseRing = svgNode("circle", { cx: 120, cy: 95, r: 69, fill: "none", stroke: base.color, "stroke-width": 27 });
+    svg.append(baseRing);
+    const polar = (radius, angle) => [120 + radius * Math.cos(angle), 95 + radius * Math.sin(angle)];
+    const sectorPath = (start, end) => {
+      const outerStart = polar(82.5, start), outerEnd = polar(82.5, end);
+      const innerEnd = polar(55.5, end), innerStart = polar(55.5, start);
+      const largeArc = end - start > Math.PI ? 1 : 0;
+      return `M${outerStart[0]} ${outerStart[1]} A82.5 82.5 0 ${largeArc} 1 ${outerEnd[0]} ${outerEnd[1]} L${innerEnd[0]} ${innerEnd[1]} A55.5 55.5 0 ${largeArc} 0 ${innerStart[0]} ${innerStart[1]} Z`;
+    };
+    let offset = 0;
+    activeItems.slice(0, -1).forEach((item) => {
+      const start = -Math.PI / 2 + offset / total * Math.PI * 2;
+      offset += Number(item.value);
+      const end = -Math.PI / 2 + offset / total * Math.PI * 2;
+      const sector = svgNode("path", { d: sectorPath(start, end), fill: item.color });
+      svg.append(sector); attachTooltip(sector, item.label, [["Count", fmt(item.value)], ["Share", pct(item.value / total)]]);
+    });
+    attachTooltip(baseRing, base.label, [["Count", fmt(base.value)], ["Share", pct(base.value / total)]]);
+  }
+  text(svg, 120, 93, center, { "font-size": 25, "font-weight": 700, fill: centerColor || COLORS.indigo });
+  text(svg, 120, 111, subtitle, { "font-size": 11, fill: COLORS.slate });
+}
+
+function render(data) {
+  dataContext = data;
+  const apps = data.portfolio.applications, risk = data.portfolio.risk, totalSnapshots = risk.active_snapshots;
+  const totalDpd90 = risk.thresholds.M12.count, portfolioRiskRate = risk.thresholds.M12.rate;
+  const thresholdIds = ["M09", "M10", "M11", "M12"];
+  const product = (label) => data.products.find((row) => row.product === label);
+  const eligibleProducts = [product("Consumer loans"), product("Cash loans")];
+  const segments = data.segments;
+
+  $("kpiApplications").textContent = `${(apps.total / 1e6).toFixed(2)}M`;
+  $("kpiApplicationsDetail").textContent = `${fmt(apps.total)} observed application records`;
+  $("kpiApprovalRate").textContent = pct(apps.approval_rate_decided);
+  $("kpiApprovalDetail").textContent = `${fmt(apps.approved)} / ${fmt(apps.decided_denominator)} approved / decided`;
+  $("kpiCancellationRate").textContent = pct(apps.cancellation_rate_all);
+  $("kpiCancellationDetail").textContent = `${fmt(apps.canceled)} / ${fmt(apps.total)} application records`;
+  $("kpiDpd90Rate").textContent = pct(portfolioRiskRate, 4);
+  $("kpiDpd90Detail").textContent = `${fmt(totalDpd90)} / ${fmt(totalSnapshots)} eligible Active snapshots`;
+
+  const outcomeItems = [
+    { label: "Approved", value: apps.approved, color: COLORS.indigo },
+    { label: "Refused", value: apps.refused, color: COLORS.amber },
+    { label: "Canceled", value: apps.canceled, color: COLORS.rose },
+    { label: "Unused offer", value: apps.unused_offer, color: "#168d7c" },
+  ];
+  donut("out", outcomeItems, (apps.total / 1e6).toFixed(2) + "M", "Applications");
+  legend("outleg", outcomeItems.map((item) => [item.label, item.color, [["Count", fmt(item.value)], ["Share", pct(item.value / apps.total)]]]));
+
+  const cancellationItems = data.products.map((row, index) => ({ label: row.product, value: row.canceled, color: [COLORS.indigo, COLORS.teal, COLORS.amber, "#8a91a5"][index] }));
+  $("cancelSub").textContent = `${fmt(apps.canceled)} canceled application records`;
+  donut("cancel", cancellationItems, pct(product("Cash loans").canceled / apps.canceled), "Cash share");
+  legend("cancelleg", cancellationItems.map((item) => [item.label, item.color, [["Canceled", fmt(item.value)], ["Share of all cancellations", pct(item.value / apps.canceled)]]]));
+
+  renderCashHotspots(data);
+  renderMix(eligibleProducts, totalSnapshots, totalDpd90);
+  renderConsumerPareto(data, portfolioRiskRate);
+  renderSeverity(data, thresholdIds);
+  renderMigration(data);
+  renderMatrix(data, portfolioRiskRate);
+  renderAdvanced(data, portfolioRiskRate);
+  renderExplorer(data);
+  bindNavigation();
+  $("sourceEvidence").textContent = `Validated local aggregates · ${data.release_decision_status} · decision ${data.release_decision_date} · ${data.validation.checks.length} deterministic build checks passed.`;
+  $("releaseEvidence").textContent = "R1–R5 are approved for internal evidence use only. R3 is model-validation context, R4 is a conditional non-forecast scenario, and R5 is snapshot-composition arithmetic; their documented limitations remain in force. This dashboard is not an external release or a credit-policy recommendation.";
+  const evidenceRefs = ["Task 03 application baseline", "Task 04B M09–M13", "Task 04B M16", "Task 04C R1–R2", "R1–R5 release decision"];
+  const evidenceHost = $("sourceLinks"); evidenceHost.replaceChildren();
+  evidenceRefs.forEach((label) => { const item = document.createElement("span"); item.textContent = label; evidenceHost.append(item); });
+}
+
+function renderCashHotspots(data) {
+  const channels = data.cash_channels;
+  const totalApps = channels.reduce((sum, row) => sum + row.applications, 0), totalCanceled = channels.reduce((sum, row) => sum + row.canceled, 0);
+  const concentration = channels.find((row) => row.channel === "Credit and cash offices");
+  const contact = channels.find((row) => row.channel === "Contact center");
+  const other = { channel: "Other Cash channels", applications: totalApps - concentration.applications - contact.applications, canceled: totalCanceled - concentration.canceled - contact.canceled };
+  other.cancellation_rate = other.canceled / other.applications;
+  const selected = [concentration, contact, other];
+  $("cashCancelSub").textContent = `${fmt(totalCanceled)} canceled Cash loan application records`;
+  $("cashAverageLegend").textContent = `Cash average ${pct(totalCanceled / totalApps)}`;
+  const svg = svgHost("combo", 520, 220, "Cash cancellation counts and within-channel rates");
+  const L = 62, R = 455, B = 154, T = 28, H = B - T;
+  const maxCount = Math.ceil(Math.max(...selected.map((x) => x.canceled)) / 50000) * 50000;
+  const maxRate = Math.ceil(Math.max(...selected.map((x) => x.cancellation_rate)) / .15) * .15;
+  for (let step = 0; step <= 5; step++) {
+    const y = B - H * step / 5;
+    line(svg, L, y, R, y, { stroke: step === 0 ? "#b8bdce" : "#e1e4ef" });
+    text(svg, L - 8, y + 4, `${Math.round(maxCount * step / 5 / 1000)}k`, { "text-anchor": "end", "font-size": 11, fill: COLORS.slate });
+    text(svg, R + 8, y + 4, `${(maxRate * step / 5 * 100).toFixed(0)}%`, { "text-anchor": "start", "font-size": 11, fill: COLORS.slate });
+  }
+  const points = [];
+  selected.forEach((row, index) => {
+    const x = 132 + index * 137, height = row.canceled / maxCount * H, yRate = B - row.cancellation_rate / maxRate * H;
+    const bar = rect(svg, x - 35, B - height, 70, height, COLORS.blue, 4);
+    attachTooltip(bar, row.channel, [["Applications", fmt(row.applications)], ["Canceled", fmt(row.canceled)], ["Cancellation rate", pct(row.cancellation_rate)], ["Share of Cash cancellations", pct(row.canceled / totalCanceled)]]);
+    const smallBar = height <= 28;
+    const countX = smallBar ? x - 38 : x;
+    text(svg, countX, smallBar ? B - 4 : B - height - 7, `${(row.canceled / 1000).toFixed(1)}k`, { "text-anchor": smallBar ? "end" : "middle", "font-size": 12, "font-weight": 750, fill: COLORS.blue });
+    text(svg, x, B + 19, index === 0 ? "Credit offices" : index === 1 ? "Contact center" : "Other channels", { "font-size": 11, "font-weight": 600 });
+    points.push([x, yRate, row]);
+  });
+  const averageY = B - (totalCanceled / totalApps) / maxRate * H;
+  line(svg, L, averageY, R, averageY, { stroke: "#a22e5b", "stroke-width": 2, "stroke-dasharray": "7 4" });
+  text(svg, R - 5, averageY - 6, `Cash avg. ${pct(totalCanceled / totalApps)}`, { "text-anchor": "end", "font-size": 11, "font-weight": 750, fill: "#8f2850", "paint-order": "stroke", stroke: "white", "stroke-width": 4, "stroke-linejoin": "round" });
+  svg.append(svgNode("polyline", { points: points.map(([x, y]) => `${x},${y}`).join(" "), fill: "none", stroke: COLORS.rose, "stroke-width": 2 }));
+  points.forEach(([x, y, row], index) => {
+    const dot = svgNode("circle", { cx: x, cy: y, r: 4.5, fill: COLORS.rose, stroke: "white", "stroke-width": 1.5 }); svg.append(dot);
+    attachTooltip(dot, row.channel, [["Applications", fmt(row.applications)], ["Canceled", fmt(row.canceled)], ["Cancellation rate", pct(row.cancellation_rate)], ["Share of Cash cancellations", pct(row.canceled / totalCanceled)]]);
+    const labelY = index === 2 ? y - 13 : y - 11;
+    svg.append(svgNode("rect", { x: x - 34, y: labelY - 12, width: 68, height: 16, rx: 4, fill: "white", "fill-opacity": .94 }));
+    text(svg, x, labelY, pct(row.cancellation_rate), { "font-size": 11, fill: "#a52e5d", "font-weight": 750 });
+  });
+  const bracketY = 188; svg.append(svgNode("path", { d: `M98 ${bracketY - 6} V${bracketY} H302 V${bracketY - 6}`, stroke: COLORS.navy, fill: "none" }));
+  text(svg, 200, 207, pct((concentration.canceled + contact.canceled) / totalCanceled), { "font-size": 17, "font-weight": 700 });
+  text(svg, 200, 219, `${fmt(concentration.canceled + contact.canceled)} / ${fmt(totalCanceled)} cancellations`, { "font-size": 10, fill: COLORS.slate });
+}
+
+function renderMix(products, activeTotal, eventTotal) {
+  const cash = products.find((x) => x.product === "Cash loans"), consumer = products.find((x) => x.product === "Consumer loans");
+  const itemsByVolume = [consumer, cash].map((x) => ({ label: x.product, value: x.risk.active_snapshots, color: x.product === "Consumer loans" ? COLORS.teal : COLORS.indigo }));
+  const itemsByRisk = [consumer, cash].map((x) => ({ label: x.product, value: x.risk.M12, color: x.product === "Consumer loans" ? COLORS.teal : COLORS.indigo }));
+  donut("mix1", itemsByVolume, pct(consumer.risk.active_snapshots / activeTotal), "Consumer share", COLORS.teal);
+  donut("mix2", itemsByRisk, pct(consumer.risk.M12 / eventTotal), "Consumer share", COLORS.teal);
+  legend("mixleg", [consumer, cash].map((x) => [x.product, x.product === "Consumer loans" ? COLORS.teal : COLORS.indigo, [["Active snapshots", fmt(x.risk.active_snapshots)], ["Snapshot share", pct(x.risk.active_snapshots / activeTotal)], ["DPD90+ snapshots", fmt(x.risk.M12)], ["DPD90+ share", pct(x.risk.M12 / eventTotal)], ["DPD90+ rate", pct(x.risk.M12_rate, 4)]]]));
+  $("mixFoot").textContent = `${fmt(activeTotal)} Active snapshots · ${fmt(eventTotal)} DPD90+ snapshots`;
+}
+
+function renderConsumerPareto(data, portfolioRate) {
+  const consumerRows = data.segments.filter((x) => x.product === "Consumer loans").sort((a, b) => b.thresholds.M12.count - a.thresholds.M12.count);
+  const eventTotal = data.products.find((x) => x.product === "Consumer loans").risk.M12;
+  $("consumerRiskSub").textContent = `${fmt(eventTotal)} Consumer DPD90+ snapshots`;
+  const svg = svgHost("pareto", 500, 220, "Consumer DPD90+ segment count and cumulative share");
+  const L = 42, R = 458, T = 16, B = 128, H = B - T, maxCount = Math.ceil(Math.max(...consumerRows.map((x) => x.thresholds.M12.count)) / 10000) * 10000;
+  for (let i = 0; i <= 2; i++) { const y = B - H * i / 2; line(svg, L, y, R, y); text(svg, L - 6, y + 3, `${Math.round(maxCount * i / 2 / 1000)}k`, { "text-anchor": "end", "font-size": 9, fill: COLORS.slate }); text(svg, R + 6, y + 3, `${Math.round(i * 50)}%`, { "text-anchor": "start", "font-size": 9, fill: COLORS.slate }); }
+  let cumulative = 0; const points = [];
+  consumerRows.forEach((row, index) => {
+    const count = row.thresholds.M12.count, x = consumerRows.length === 1 ? (L + R) / 2 : L + 45 + index * ((R - L - 90) / (consumerRows.length - 1)), height = count / maxCount * H; cumulative += count;
+    const bar = rect(svg, x - 25, B - height, 50, height, COLORS.rose, 3);
+    attachTooltip(bar, row.channel, segmentTooltip(row));
+    text(svg, x, height > 22 ? B - height + 13 : B - height - 4, `${(count / 1000).toFixed(1)}k`, { "font-size": 10, fill: height > 22 ? "white" : COLORS.rose, "font-weight": 750 });
+    text(svg, x, B + 14, shortChannel(row.channel), { "font-size": 10, "font-weight": 600 });
+    points.push([x, B - cumulative / eventTotal * H, cumulative / eventTotal]);
+  });
+  svg.append(svgNode("polyline", { points: points.map(([x, y]) => `${x},${y}`).join(" "), fill: "none", stroke: COLORS.navy, "stroke-width": 2.5 }));
+  points.forEach(([x, y, share], index) => { const point = svgNode("circle", { cx: x, cy: y, r: 3.5, fill: COLORS.navy, stroke: "white", "stroke-width": 1.5 }); svg.append(point); attachTooltip(point, consumerRows[index].channel, [["Cumulative DPD90+ snapshots", fmt(share * eventTotal)], ["Share of Consumer DPD90+", pct(share)]]); if (index < points.length - 1) text(svg, x, y + (index === 0 ? 13 : -6), pct(share), { "font-size": 9, "font-weight": 750, fill: COLORS.navy }); });
+  svg.append(svgNode("path", { d: "M72 159 V163 H278 V159", stroke: COLORS.navy, fill: "none" }));
+  text(svg, 175, 178, pct(consumerRows.slice(0, 2).reduce((sum, row) => sum + row.thresholds.M12.count, 0) / eventTotal), { "font-size": 14, "font-weight": 700 });
+  text(svg, 175, 193, `${fmt(consumerRows.slice(0, 2).reduce((sum, row) => sum + row.thresholds.M12.count, 0))} / ${fmt(eventTotal)} DPD90+`, { "font-size": 9, fill: COLORS.slate });
+
+  const rateSvg = svgHost("riskrate", 500, 190, "Consumer segment DPD90+ rates and portfolio reference");
+  const sorted = [...consumerRows].sort((a, b) => b.thresholds.M12.rate - a.thresholds.M12.rate), maxRate = Math.ceil(Math.max(...sorted.map((x) => x.thresholds.M12.rate), portfolioRate) / .0025) * .0025;
+  const referenceX = 132 + portfolioRate / maxRate * 310; line(rateSvg, referenceX, 16, referenceX, 157, { stroke: "#5d6380", "stroke-width": 2, "stroke-dasharray": "5 3" });
+  sorted.forEach((row, index) => {
+    const y = 24 + index * 32, rate = row.thresholds.M12.rate, width = rate / maxRate * 310;
+    text(rateSvg, 4, y + 13, shortChannel(row.channel), { "text-anchor": "start", "font-size": 10, "font-weight": 600 });
+    const bar = rect(rateSvg, 132, y, width, 20, COLORS.rose, 4); attachTooltip(bar, row.channel, segmentTooltip(row));
+    const labelX = 138 + width;
+    const inside = labelX > 450;
+    text(rateSvg, inside ? 451 : labelX + 3, y + 14, pct(rate, 4), { "text-anchor": inside ? "end" : "start", "font-size": 10, "font-weight": 750, fill: inside ? "white" : COLORS.navy });
+  });
+  $("portfolioAverage").textContent = `– – Portfolio rate ${pct(portfolioRate, 4)}`;
+}
+
+function renderSeverity(data, ids) {
+  const consumerCW = data.segments.find((x) => x.product === "Consumer loans" && x.channel === "Country-wide");
+  const consumerStone = data.segments.find((x) => x.product === "Consumer loans" && x.channel === "Stone");
+  const other = { label: "All other released segments", color: COLORS.gray };
+  const groups = [{ label: "Consumer / Country-wide", color: COLORS.rose, row: consumerCW }, { label: "Consumer / Stone", color: COLORS.amber, row: consumerStone }, other];
+  const svg = svgHost("severity", 360, 320, "DPD threshold concentration across released segments");
+  const B = 236, H = 160, overall = ids.map((id) => data.portfolio.risk.thresholds[id].count);
+  for (let step = 0; step <= 4; step++) {
+    const y = B - H * step / 4;
+    line(svg, 38, y, 355, y, { stroke: step === 0 ? "#c3c7d7" : "#eceef5" });
+    text(svg, 32, y + 3, `${step * 25}%`, { "text-anchor": "end", "font-size": 9, fill: COLORS.slate });
+  }
+  ids.forEach((id, index) => {
+    const total = overall[index], x = 69 + index * 90, c1 = consumerCW.thresholds[id].count, c2 = consumerStone.thresholds[id].count, counts = [c1, c2, total - c1 - c2];
+    let offset = 0;
+    groups.forEach((group, gi) => {
+      const share = counts[gi] / total, h = share * H, bar = rect(svg, x - 25, B - offset - h, 50, h, group.color);
+      attachTooltip(bar, `${group.label} · ${data.portfolio.risk.thresholds[id].name}`, [["Delinquent snapshots", fmt(counts[gi])], ["Threshold total", fmt(total)], ["Share", pct(share)]]);
+      if (h > 18) text(svg, x, B - offset - h / 2 + 3, pct(share, 1), { "font-size": 9, fill: gi === 2 ? COLORS.navy : "white", "font-weight": 700 });
+      offset += h;
+    });
+    const topShare = (c1 + c2) / total; text(svg, x, 23, pct(topShare), { "font-size": 12, "font-weight": 750 });
+    text(svg, x, 253, data.portfolio.risk.thresholds[id].name.replace("DPD", "DPD "), { "font-size": 9, "font-weight": 700 }); text(svg, x, 268, `${fmt(total)} events`, { "font-size": 8, fill: COLORS.slate });
+  });
+  legend("sevleg", groups.map((g) => [g.label, g.color]));
+}
+
+function renderMigration(data) {
+  const m = data.migration, origin = $("origin"); origin.replaceChildren();
+  m.origins.forEach((id, index) => { const option = document.createElement("option"); option.value = id; option.textContent = humanDpd(m.origin_names[index]); origin.append(option); });
+  origin.value = "3";
+  const colors = [COLORS.teal, "#83c9b9", "#7c82d6", COLORS.rose, "#922b65", COLORS.gray];
+  const labels = ["Return DPD0", "Improve", "Same bucket", "Worsen", "Remain 90+", "Completed"];
+  const legendItems = labels.map((label, i) => [label, colors[i]]); legend("migleg", legendItems);
+
+  // The overview uses the exact released M16 counts for five delinquent origins.
+  // Group adjacent destination buckets only for display; tooltips retain the exact
+  // grouped count and the full eligible-pair denominator for each origin.
+  const overview = svgHost("migration", 360, 320, "Observed delinquency migration by starting bucket");
+  const overviewBase = 230, overviewHeight = 170;
+  [0, .25, .5, .75, 1].forEach((share, index) => {
+    const y = overviewBase - share * overviewHeight;
+    line(overview, 27, y, 355, y, { stroke: index === 0 ? "#c3c7d7" : "#eceef5" });
+    text(overview, 22, y + 3, `${Math.round(share * 100)}%`, { "text-anchor": "end", "font-size": 8, fill: COLORS.slate });
+  });
+  for (let oi = 1; oi <= 5; oi++) {
+    const originPairs = m.pairs.filter((x) => Number(x.origin_bucket_id) === Number(m.origins[oi]));
+    const counts = Array(7).fill(0);
+    originPairs.forEach((x) => { counts[Number(x.destination_bucket_id)] = Number(x.transition_pairs); });
+    const denominator = Number(originPairs[0]?.eligible_pairs_from_origin || 0);
+    const groups = [
+      { label: labels[0], count: counts[0], color: colors[0] },
+      { label: labels[1], count: counts.slice(1, oi).reduce((a, b) => a + b, 0), color: colors[1] },
+      { label: oi === 5 ? labels[4] : labels[2], count: counts[oi], color: oi === 5 ? colors[4] : colors[2] },
+      { label: labels[3], count: counts.slice(oi + 1, 6).reduce((a, b) => a + b, 0), color: colors[3] },
+      { label: labels[5], count: counts[6], color: colors[5] },
+    ];
+    const x = 54 + (oi - 1) * 62;
+    if (oi === 3) rect(overview, x - 25, 10, 50, 272, "#fff7e9", 6);
+    let offset = 0;
+    groups.forEach((group) => {
+      const rate = denominator ? group.count / denominator : 0;
+      const height = rate * overviewHeight;
+      const mark = rect(overview, x - 21, overviewBase - offset - height, 42, height, group.color, 0);
+      attachTooltip(mark, `Starting ${humanDpd(m.origin_names[oi])} → ${group.label}`, [
+        ["Observed transition pairs", fmt(group.count)],
+        ["Eligible pairs from origin", fmt(denominator)],
+        ["Origin-conditional rate", pct(rate)],
+        ["Grain", m.grain],
+        ["Interpretation", m.interpretation],
+      ]);
+      if (height >= 22) text(overview, x, overviewBase - offset - height / 2 + 3, pct(rate, 1), { "font-size": 8, fill: group === groups[1] || group === groups[4] ? COLORS.navy : "white", "font-weight": 700 });
+      offset += height;
+    });
+    text(overview, x, 247, humanDpd(m.origin_names[oi]), { "font-size": 8, "font-weight": oi === 3 ? 750 : 600 });
+    if (oi === 3) text(overview, x, 8, "Escalation", { "font-size": 7, fill: "#9b681c", "font-weight": 750 });
+  }
+
+  function paintOrigin() {
+    const oi = Number(origin.value), row = m.matrix_rates[oi], exact = m.pairs.filter((x) => Number(x.origin_bucket_id) === Number(m.origins[oi]));
+    const rawCounts = Array(7).fill(0); exact.forEach((x) => { rawCounts[Number(x.destination_bucket_id)] = Number(x.transition_pairs); });
+    let series;
+    if (oi === 0) series = rawCounts.map((count, i) => ({ label: m.destination_names[i], count, rate: row[i], color: i === 6 ? colors[5] : i === 0 ? colors[0] : colors[3] }));
+    else {
+      const worsening = rawCounts.slice(oi + 1, 6).reduce((sum, v) => sum + v, 0);
+      const improve = rawCounts.slice(1, oi).reduce((sum, v) => sum + v, 0);
+      series = [
+        { label: "Return DPD0", count: rawCounts[0], rate: row[0], color: colors[0] },
+        { label: "Improve", count: improve, rate: row.slice(1, oi).reduce((sum, v) => sum + v, 0), color: colors[1] },
+        { label: oi === 5 ? "Remain 90+" : "Same bucket", count: rawCounts[oi], rate: row[oi], color: oi === 5 ? colors[4] : colors[2] },
+        { label: "Worsen", count: worsening, rate: row.slice(oi + 1, 6).reduce((sum, v) => sum + v, 0), color: colors[3] },
+        { label: "Completed", count: rawCounts[6], rate: row[6], color: colors[5] },
+      ].filter((x) => x.count > 0 || x.rate > 0);
+    }
+    const host = $("transitionchart"); host.replaceChildren();
+    const total = Number(exact[0]?.eligible_pairs_from_origin || 0);
+    series.forEach((part) => {
+      const wrap = document.createElement("div"); wrap.className = "rowbar";
+      const label = document.createElement("span"); label.textContent = part.label;
+      const track = document.createElement("div"); track.style.cssText = "background:#f0eff8;border-radius:4px;min-width:80px";
+      const bar = document.createElement("i"); bar.style.cssText = `display:block;width:${Math.max(0, part.rate * 100)}%;height:12px;background:${part.color};border-radius:4px`;
+      const exactLabel = document.createElement("b"); exactLabel.textContent = `${pct(part.rate)} · ${fmt(part.count)}`;
+      track.append(bar); wrap.append(label, track, exactLabel); host.append(wrap);
+      attachTooltip(wrap, part.label, [["Transition pairs", fmt(part.count)], ["Eligible pairs from origin", fmt(total)], ["Origin-conditional rate", pct(part.rate)]]);
+    });
+    const shownPairs = series.reduce((sum, part) => sum + part.count, 0);
+    $("transitionbasis").textContent = `Eligible pairs from ${humanDpd(m.origin_names[oi])}: ${fmt(total)} · displayed outcome groups: ${fmt(shownPairs)}. Conditional rates use the origin denominator.`;
+    const table = document.createElement("table");
+    table.innerHTML = `<thead><tr><th>Origin →</th>${m.destination_names.map((x) => `<th>${escapeHtml(humanDpd(x))}</th>`).join("")}</tr></thead><tbody>${m.matrix_rates.map((rateRow, i) => {
+      const originId = m.origins[i], originName = m.origin_names[i], rowPairs = m.pairs.filter((x) => Number(x.origin_bucket_id) === Number(originId));
+      return `<tr><th>${escapeHtml(humanDpd(originName))}</th>${rateRow.map((rate, j) => { const record = rowPairs.find((x) => Number(x.destination_bucket_id) === j); return `<td title="${fmt(record?.transition_pairs || 0)} / ${fmt(record?.eligible_pairs_from_origin || 0)}">${pct(rate)}</td>`; }).join("")}</tr>`;
+    }).join("")}</tbody>`;
+    $("matrixtable").replaceChildren(table);
+  }
+  origin.addEventListener("change", paintOrigin); paintOrigin();
+}
+
+function renderMatrix(data, portfolioRate) {
+  const selector = $("mode"); $("matrixSub").textContent = `Investigation priorities · ${data.segments.length} released risk-linked segments`;
+  $("matrixFoot").textContent = `Reference averages, not policy limits · ${data.consumer_risk_excluded_channels.length} Consumer channels outside risk release · Different denominators`;
+  function draw() {
+    const mode = selector.value, svg = svgHost("matrix", 500, 430, "Application cancellation and DPD90+ investigation matrix");
+    const L = 54, R = 488, T = 38, B = 332, xmax = 60, ymax = Math.ceil(Math.max(1.5, ...data.segments.map((x) => x.thresholds.M12.rate * 100)) / .5) * .5;
+    const x = (v) => L + v / xmax * (R - L), y = (v) => B - v / ymax * (B - T);
+    const apps = data.portfolio.applications, xr = x(apps.cancellation_rate_all * 100), yr = y(portfolioRate * 100);
+    [[L,T,xr-L,yr-T,"#fbeaf1"],[xr,T,R-xr,yr-T,"#fff2df"],[L,yr,xr-L,B-yr,"#f3f3f9"],[xr,yr,R-xr,B-yr,"#e6f6ef"]].forEach((v) => rect(svg, v[0], v[1], v[2], v[3], v[4]));
+    [["Risk control",L+7,T+14,"start","#b8326d"],["Dual challenge",R-5,T+14,"end","#946019"],["Monitor evidence",L+7,Math.min(B-18,yr+28),"start",COLORS.slate],["Investigate conversion",R-5,Math.min(B-18,yr+28),"end","#087b62"]].forEach(([label, px, py, anchor, color]) => text(svg, px, py, label, { "text-anchor": anchor, fill: color, "font-size": 9, "font-weight": 700 }));
+    for (let i = 0; i <= 6; i++) { const v = xmax * i / 6; line(svg, x(v), T, x(v), B, { stroke: "#d2d5e4" }); text(svg, x(v), B + 17, `${v.toFixed(0)}%`, { "font-size": 9, "font-weight": 600, fill: COLORS.slate }); }
+    for (let i = 0; i <= ymax / .5; i++) { const v = .5 * i; line(svg, L, y(v), R, y(v), { stroke: "#d2d5e4" }); text(svg, L - 5, y(v) + 3, `${v.toFixed(1)}%`, { "text-anchor": "end", "font-size": 9, "font-weight": 600, fill: COLORS.slate }); }
+    line(svg, xr, T, xr, B, { stroke: "#9296aa", "stroke-dasharray": "4 4" }); line(svg, L, yr, R, yr, { stroke: "#9296aa", "stroke-dasharray": "4 4" });
+    text(svg, R - 4, yr - 6, pct(portfolioRate, 4), { "text-anchor": "end", "font-size": 9, "font-weight": 700, fill: COLORS.navy, "paint-order": "stroke", stroke: "white", "stroke-width": 3 }); text(svg, xr, B + 30, pct(apps.cancellation_rate_all), { "font-size": 9, "font-weight": 700, fill: COLORS.navy });
+    text(svg, 266, 392, "Cancellation rate · all applications", { "font-size": 10, "font-weight": 700 });
+    text(svg, 0, 0, "DPD90+ snapshot rate", { transform: "translate(13 220) rotate(-90)", "font-size": 10, "font-weight": 700 });
+    let marks;
+    if (mode === "product") marks = data.products.filter((p) => p.risk).map((p) => ({ product: p.product, channel: "All eligible channels", applications: p.applications, canceled: p.canceled, cancellation_rate: p.cancellation_rate, active_snapshots: p.risk.active_snapshots, risk_count: p.risk.M12, risk_rate: p.risk.M12_rate, coverage: p.risk.active_linkage_coverage, active_linked_ids: p.risk.active_linked_ids }));
+    else marks = data.segments.filter((s) => mode === "all" || s.product === mode).map((s) => ({ product: s.product, channel: s.channel, applications: s.application_count, canceled: s.canceled_count, cancellation_rate: s.cancellation_rate, active_snapshots: s.active_snapshots, risk_count: s.thresholds.M12.count, risk_rate: s.thresholds.M12.rate, coverage: s.active_linkage_coverage, active_linked_ids: s.active_linked_ids }));
+    const N_REF = 747553, R_MAX = 24, matrixPoints = [];
+    marks.sort((a, b) => b.applications - a.applications).forEach((mark) => {
+      const cx = x(mark.cancellation_rate * 100), cy = y(mark.risk_rate * 100), radius = R_MAX * Math.sqrt(mark.applications / N_REF);
+      const color = mark.product === "Cash loans" ? COLORS.indigo : COLORS.teal;
+      const point = svgNode("circle", { cx, cy, r: radius, "data-applications": mark.applications, fill: color, "fill-opacity": .78, stroke: "white", "stroke-width": 1, "pointer-events": "none", class: "matrix-point" }); svg.append(point); matrixPoints.push(point);
+      attachTooltip(point, `${mark.product} / ${mark.channel}`, [["Applications", fmt(mark.applications)], ["Canceled", fmt(mark.canceled)], ["Cancellation rate", pct(mark.cancellation_rate, 4)], ["Active snapshots", fmt(mark.active_snapshots)], ["DPD90+ snapshots", fmt(mark.risk_count)], ["DPD90+ rate", pct(mark.risk_rate, 4)], ["Active linkage coverage", pct(mark.coverage)], ["Active-linked IDs", fmt(mark.active_linked_ids)]]);
+      const showLabel = mode === "product" || (mark.product === "Consumer loans" && ["Country-wide", "Stone"].includes(mark.channel)) || (mark.product === "Cash loans" && ["Credit and cash offices", "Contact center"].includes(mark.channel));
+      if (showLabel) {
+        const label = mode === "product" ? mark.product.replace(" loans", "") : shortChannel(mark.channel);
+        const bottomPair = ["Credit offices", "Contact center"].includes(label) && cy > B - 65;
+        const rightSide = cx + radius + 122 <= R;
+        if (bottomPair) {
+          const centerAbove = label === "Credit offices";
+          text(svg, cx, centerAbove ? cy - radius - 7 : cy + radius + 12, label, { "text-anchor": "middle", "font-size": 9, "font-weight": 750, fill: color, "pointer-events": "none", "paint-order": "stroke", stroke: "white", "stroke-width": 3, "stroke-linejoin": "round" });
+        } else {
+          text(svg, rightSide ? cx + radius + 4 : cx - radius - 4, cy - 3, label, { "text-anchor": rightSide ? "start" : "end", "font-size": 9, "font-weight": 750, fill: color, "pointer-events": "none", "paint-order": "stroke", stroke: "white", "stroke-width": 3, "stroke-linejoin": "round" });
+        }
+      }
+    });
+    const nearestMark = (event) => {
+      const candidates = matrixPoints.map((point) => { const box = point.getBoundingClientRect(), cx = (box.left + box.right) / 2, cy = (box.top + box.bottom) / 2, radius = Math.max(12, box.width / 2), distance = Math.hypot(event.clientX - cx, event.clientY - cy); return { point, radius, distance }; }).filter((v) => v.distance <= v.radius).sort((a, b) => a.distance / a.radius - b.distance / b.radius);
+      if (candidates.length) candidates[0].point.__showTooltip?.(event); else $("tip").style.display = "none";
+    };
+    svg.addEventListener("pointermove", nearestMark); svg.addEventListener("click", nearestMark);
+    svg.addEventListener("pointerleave", () => { $("tip").style.display = "none"; });
+  }
+  selector.addEventListener("change", draw); draw();
+}
+
+function renderAdvanced(data, portfolioRate) {
+  const scenario = data.markov.scenario, validation = data.markov.validation;
+  $("scenarioSeed").textContent = fmt(scenario.seed_population); $("scenarioCoverage").textContent = `${pct(scenario.coverage)} of approved Consumer/Cash application IDs`;
+  $("scenarioCompleted").textContent = pct(scenario.step_6_completed);
+  $("scenarioGuardrail").textContent = `${scenario.disposition} Step 0 and Step 6 are observed model outputs only; intermediate steps are not displayed in the design reference.`;
+  const startRate = scenario.step_0.DPD90_PLUS, endRate = scenario.step_6.DPD90_PLUS;
+  const chart = svgHost("scenarioChart", 480, 200, "Conditional scenario DPD90+ endpoint comparison, steps zero and six");
+  line(chart, 50, 170, 450, 170, { stroke: "#ddd" });
+  const ymax = Math.max(startRate, endRate) * 1.2, h0 = startRate / ymax * 132, h6 = endRate / ymax * 132;
+  rect(chart, 120, 170 - h0, 80, h0, "#aaa7e6", 4); rect(chart, 300, 170 - h6, 80, h6, COLORS.rose, 4);
+  text(chart, 160, 162 - h0, pct(startRate, 4), { "font-size": 13, "font-weight": 650 }); text(chart, 340, 162 - h6, pct(endRate, 4), { "font-size": 13, "font-weight": 650 }); text(chart, 160, 189, "Step 0"); text(chart, 340, 189, "Step 6");
+  const maxBrier = Math.max(validation.brier_markov, validation.brier_persistence);
+  $("brierMarkov").innerHTML = `<span>Markov</span><i style="width:${validation.brier_markov / maxBrier * 100}%;background:${COLORS.indigo}"></i><b>${Number(validation.brier_markov).toFixed(6)}</b>`;
+  $("brierPersistence").innerHTML = `<span>Persistence</span><i style="width:${validation.brier_persistence / maxBrier * 100}%;background:#aeb5cd"></i><b>${Number(validation.brier_persistence).toFixed(6)}</b>`;
+  $("markovEvidence").textContent = `${fmt(validation.holdout_triples)} held-out complete triples · ${fmt(validation.holdout_ids)} IDs · ${pct(validation.relative_improvement)} lower Brier in this split. Selected complete sequences; repeated observations have no cluster-aware interval; no prospective validation.`;
+
+  const sensitivity = data.sensitivity.scenarios, baseline = sensitivity.find((x) => x.shift_pp === 0), min = Math.min(...sensitivity.map((x) => x.shift_pp)), max = Math.max(...sensitivity.map((x) => x.shift_pp));
+  $("sensitivityBase").textContent = pct(baseline.rate, 4);
+  const slider = $("shift"); slider.min = min; slider.max = max; slider.step = Math.min(...sensitivity.slice(1).map((x, i) => x.shift_pp - sensitivity[i].shift_pp)); slider.value = max;
+  const updateSensitivity = () => {
+    const chosen = sensitivity.find((x) => Math.abs(x.shift_pp - Number(slider.value)) < 1e-8) || baseline;
+    $("simrate").textContent = pct(chosen.rate, 4); $("simdetail").textContent = `${chosen.shift_pp.toFixed(1)} percentage points shifted in snapshot weight · ${Number(chosen.change_bps).toFixed(4)} basis-point arithmetic change`;
+    const stone = data.segments.find((x) => x.product === "Consumer loans" && x.channel === "Stone").active_snapshots / data.portfolio.risk.active_snapshots * 100;
+    const office = data.segments.find((x) => x.product === "Cash loans" && x.channel === "Credit and cash offices").active_snapshots / data.portfolio.risk.active_snapshots * 100;
+    const other = 100 - stone - office, shifted = chosen.shift_pp;
+    $("mixsim").innerHTML = [["Baseline", stone, office, other], ["Scenario", stone - shifted, office + shifted, other]].map(([label, a, b, c]) => `<small>${label}</small><div class="explorerbar"><span style="width:${a}%;background:${COLORS.amber}">${Number(a).toFixed(2)}%</span><span style="width:${b}%;background:${COLORS.indigo}">${Number(b).toFixed(2)}%</span><span style="width:${c}%;background:#a3a9bb">Other</span></div>`).join("") + `<small>Amber: Consumer / Stone · Indigo: Cash / Credit and cash offices · Gray: other approved segments</small>`;
+  };
+  slider.addEventListener("input", updateSensitivity); updateSensitivity();
+
+  const cash = data.cash_channels;
+  const table = document.createElement("table"); table.innerHTML = `<thead><tr><th>Channel</th><th>Applications</th><th>Canceled</th><th>Rate</th><th>Share of Cash cancellations</th></tr></thead><tbody>${cash.map((row) => `<tr><td>${escapeHtml(row.channel)}</td><td>${fmt(row.applications)}</td><td>${fmt(row.canceled)}</td><td>${pct(row.cancellation_rate)}</td><td>${pct(row.canceled / cash.reduce((sum, x) => sum + x.canceled, 0), 4)}</td></tr>`).join("")}</tbody>`;
+  $("cashdetail").replaceChildren(table);
+  $("sourceEvidence").textContent += ` Source data is generated from the release-approved local artifacts and fingerprinted in the machine-readable dashboard data file.`;
+}
+
+function renderExplorer(data) {
+  const productSelect = $("ep"), channelSelect = $("ec");
+  function refreshChannels() {
+    const matched = data.segments.filter((x) => productSelect.value === "All" || x.product === productSelect.value);
+    const current = channelSelect.value;
+    channelSelect.innerHTML = `<option>All</option>${[...new Set(matched.map((x) => x.channel))].sort().map((channel) => `<option>${escapeHtml(channel)}</option>`).join("")}`;
+    if ([...channelSelect.options].some((o) => o.value === current)) channelSelect.value = current;
+    draw();
+  }
+  function draw() {
+    const rows = data.segments.filter((x) => (productSelect.value === "All" || x.product === productSelect.value) && (channelSelect.value === "All" || x.channel === channelSelect.value));
+    const sum = (key) => rows.reduce((total, row) => total + row[key], 0);
+    const apps = sum("application_count"), cancels = sum("canceled_count"), active = sum("active_snapshots"), events = rows.reduce((total, row) => total + row.thresholds.M12.count, 0);
+    $("explorekpi").innerHTML = [["Matched applications", fmt(apps)], ["Cancellation rate", pct(cancels / apps)], ["Active snapshots", fmt(active)], ["DPD90+ rate", pct(events / active, 4)]].map(([label, value]) => `<div><small>${label}</small><strong>${value}</strong></div>`).join("");
+    const sorted = [...rows].sort((a, b) => b.thresholds.M12.count - a.thresholds.M12.count), maxEvent = Math.max(1, ...sorted.map((r) => r.thresholds.M12.count));
+    $("explorechart").innerHTML = `<h3>DPD90+ snapshots by selected segment</h3>${sorted.map((row) => `<div class="explorebar-row"><small>${escapeHtml(row.product)} / ${escapeHtml(row.channel)}</small><div class="exploretrack"><i style="width:${row.thresholds.M12.count / maxEvent * 100}%"></i></div><small>${fmt(row.thresholds.M12.count)}</small></div>`).join("")}`;
+    const table = document.createElement("table"); table.innerHTML = `<thead><tr><th>Product / channel</th><th>Applications</th><th>Canceled</th><th>Active snapshots</th><th>DPD90+</th><th>Rate</th><th>Active IDs / coverage</th></tr></thead><tbody>${rows.map((row) => `<tr><td>${escapeHtml(row.product)} / ${escapeHtml(row.channel)}</td><td>${fmt(row.application_count)}</td><td>${fmt(row.canceled_count)}</td><td>${fmt(row.active_snapshots)}</td><td>${fmt(row.thresholds.M12.count)}</td><td>${pct(row.thresholds.M12.rate, 4)}</td><td>${fmt(row.active_linked_ids)} / ${pct(row.active_linkage_coverage)}</td></tr>`).join("")}</tbody>`;
+    $("exploretable").replaceChildren(table);
+  }
+  productSelect.addEventListener("change", refreshChannels); channelSelect.addEventListener("change", draw); refreshChannels();
+  $("explorerNote").textContent = `The explorer covers ${data.segments.length} matched Cash/Consumer product-channel segments. It omits ${fmt(data.consumer_risk_excluded_applications)} Consumer applications (${fmt(data.consumer_risk_excluded_cancellations)} canceled) across channels without released risk observations; those records are not assigned zero risk. Revolving and XNA remain outside the released risk scope. Rates are calculated from summed counts, not averages of segment rates.`;
+}
+
+function segmentTooltip(row) {
+  const base = dataContext.portfolio.risk;
+  return [["Active snapshots", fmt(row.active_snapshots)], ["DPD90+ snapshots", fmt(row.thresholds.M12.count)], ["DPD90+ rate", pct(row.thresholds.M12.rate, 4)], ["Contribution to portfolio DPD90+", pct(row.thresholds.M12.contribution, 2)], ["Snapshot volume share", pct(row.active_snapshots / base.active_snapshots, 2)], ["Risk lift", `${Number(row.thresholds.M12.lift).toFixed(2)}×`], ["Active-linked IDs", fmt(row.active_linked_ids)], ["Active linkage coverage", pct(row.active_linkage_coverage)]];
+}
+function shortChannel(channel) {
+  return ({ "Credit and cash offices": "Credit offices", "Regional / Local": "Regional", "Channel of corporate sales": "Corporate", "Car dealer": "Dealer" })[channel] || channel;
+}
+function humanDpd(bucket) {
+  return ({ DPD0: "DPD 0", DPD1_9: "DPD 1–9", DPD10_29: "DPD 10–29", DPD30_59: "DPD 30–59", DPD60_89: "DPD 60–89", DPD90_PLUS: "DPD 90+" })[bucket] || bucket;
+}
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+function bindNavigation() {
+  const advanced = $("advanced"), explorer = $("explorer");
+  $("more").addEventListener("click", () => advanced.showModal()); $("close").addEventListener("click", () => advanced.close());
+  $("explore").addEventListener("click", () => explorer.showModal()); $("exploreclose").addEventListener("click", () => explorer.close());
+  document.querySelectorAll("[data-tab]").forEach((button) => button.addEventListener("click", () => {
+    document.querySelectorAll("[data-tab]").forEach((item) => item.classList.toggle("selected", item === button));
+    document.querySelectorAll(".tab").forEach((section) => { section.hidden = section.id !== button.dataset.tab; });
+  }));
+}
+
+const embeddedDashboardData = {"architecture":["Portfolio Overview","Portfolio Diagnosis","Early Warning & Risk Evolution","Strategy & Policy Evaluation"],"cash_channels":[{"applications":40875,"canceled":2523,"cancellation_rate":0.06172477064220183,"channel":"AP+ (Cash loan)"},{"applications":27,"canceled":0,"cancellation_rate":0,"channel":"Car dealer"},{"applications":4756,"canceled":118,"cancellation_rate":0.0248107653490328,"channel":"Channel of corporate sales"},{"applications":59987,"canceled":29890,"cancellation_rate":0.4982746261690033,"channel":"Contact center"},{"applications":42255,"canceled":866,"cancellation_rate":0.02049461602177257,"channel":"Country-wide"},{"applications":593197,"canceled":235167,"cancellation_rate":0.3964399685096182,"channel":"Credit and cash offices"},{"applications":3012,"canceled":22,"cancellation_rate":0.0073041168658698535,"channel":"Regional / Local"},{"applications":3444,"canceled":5,"cancellation_rate":0.0014518002322880372,"channel":"Stone"}],"consumer_risk_excluded_applications":986,"consumer_risk_excluded_cancellations":938,"consumer_risk_excluded_channels":[{"applications":28,"canceled":18,"channel":"AP+ (Cash loan)"},{"applications":958,"canceled":920,"channel":"Credit and cash offices"}],"generated_from":"Pinned accepted Task 03/04B/04C aggregate artifacts; no raw-data scan or analytical rerun.","markov":{"scenario":{"approved_base":939010,"coverage":0.09307994590046964,"disposition":"Conditional mathematical scenario, not forecast; relative transition steps; Completed absorbing only as an assumption.","seed_population":87403,"step_0":{"Completed":0,"DPD0":0.9865107605,"DPD10_29":0.0021280734,"DPD1_9":0.0082834685,"DPD30_59":0.0008008878,"DPD60_89":0.0005606215,"DPD90_PLUS":0.0017161882},"step_6":{"Completed":0.3702616417,"DPD0":0.6098269286,"DPD10_29":0.0051366546,"DPD1_9":0.0099094914,"DPD30_59":0.000805925,"DPD60_89":0.0005217649,"DPD90_PLUS":0.0035375936},"step_6_completed":0.3702616417},"validation":{"brier_markov":0.18647620148160263,"brier_persistence":0.2062470030128203,"holdout_ids":182168,"holdout_triples":331583,"limitations":["relative MONTHS_BALANCE is not calendar time or verified months-on-books","initial month -1 state is observed for only a selected subset of the approved base","training and holdout relative windows differ and may represent different maturity/selection","holdout conditions on complete three-month observation, inducing survivor/coverage selection","repeated triples per held-out loan are correlated; Brier has no cluster-aware interval","no borrower balance, funding, loss, policy or intervention data","a pooled transition matrix assumes time-homogeneous transitions and ignores covariates","conditional scenario is not a portfolio forecast or policy effect"],"relative_improvement":0.09585982459094804}},"migration":{"destination_names":["DPD0","DPD1_9","DPD10_29","DPD30_59","DPD60_89","DPD90_PLUS","Completed"],"destinations":["0","1","2","3","4","5","6"],"grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","matrix_rates":[[0.9121971043785275,0.0073835426900315405,0.0035160575135115626,0.0000717102393436091,2.374511236543e-7,0.0000229140334326433,0.07680843369402951],[0.49024789476798075,0.39400871674522253,0.01470211213441931,0.027254619677756522,0,0,0.07378665667462087],[0.41233683675199184,0.008073402271571453,0.3791532463129344,0.07043566706221394,0.0016740125444990677,0,0.1283268350567893],[0.14981495188749075,0.07179866765358993,0.022649888971132494,0.04455958549222798,0.5890451517394523,0.010510732790525537,0.11162102146558105],[0.037092731829573934,0.0015037593984962407,0.0020050125313283208,0.0035087719298245615,0.006265664160401002,0.8957393483709273,0.05388471177944862],[0.028196429564540347,0.0000370761729974232,0.0000185380864987116,0,0.0000185380864987116,0.9412713419720816,0.030458076117383163]],"metric_id":"M16","origin_names":["DPD0","DPD1_9","DPD10_29","DPD30_59","DPD60_89","DPD90_PLUS"],"origins":["0","1","2","3","4","5"],"pairs":[{"destination_bucket":"DPD0","destination_bucket_id":"0","eligible_pairs_from_origin":"8422786","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD0","origin_bucket_id":"0","origin_conditional_transition_rate":"0.9121971043785274848","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"7683241"},{"destination_bucket":"DPD1_9","destination_bucket_id":"1","eligible_pairs_from_origin":"8422786","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD0","origin_bucket_id":"0","origin_conditional_transition_rate":"0.0073835426900315406","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"62190"},{"destination_bucket":"DPD10_29","destination_bucket_id":"2","eligible_pairs_from_origin":"8422786","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD0","origin_bucket_id":"0","origin_conditional_transition_rate":"0.0035160575135115626","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"29615"},{"destination_bucket":"DPD30_59","destination_bucket_id":"3","eligible_pairs_from_origin":"8422786","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD0","origin_bucket_id":"0","origin_conditional_transition_rate":"0.0000717102393436091","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"604"},{"destination_bucket":"DPD60_89","destination_bucket_id":"4","eligible_pairs_from_origin":"8422786","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD0","origin_bucket_id":"0","origin_conditional_transition_rate":"0.0000002374511236543","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"2"},{"destination_bucket":"DPD90_PLUS","destination_bucket_id":"5","eligible_pairs_from_origin":"8422786","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD0","origin_bucket_id":"0","origin_conditional_transition_rate":"0.0000229140334326433","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"193"},{"destination_bucket":"Completed","destination_bucket_id":"6","eligible_pairs_from_origin":"8422786","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD0","origin_bucket_id":"0","origin_conditional_transition_rate":"0.0768084336940295052","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"646941"},{"destination_bucket":"DPD0","destination_bucket_id":"0","eligible_pairs_from_origin":"101414","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD1_9","origin_bucket_id":"1","origin_conditional_transition_rate":"0.4902478947679807522","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"49718"},{"destination_bucket":"DPD1_9","destination_bucket_id":"1","eligible_pairs_from_origin":"101414","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD1_9","origin_bucket_id":"1","origin_conditional_transition_rate":"0.3940087167452225531","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"39958"},{"destination_bucket":"DPD10_29","destination_bucket_id":"2","eligible_pairs_from_origin":"101414","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD1_9","origin_bucket_id":"1","origin_conditional_transition_rate":"0.0147021121344193109","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"1491"},{"destination_bucket":"DPD30_59","destination_bucket_id":"3","eligible_pairs_from_origin":"101414","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD1_9","origin_bucket_id":"1","origin_conditional_transition_rate":"0.0272546196777565228","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"2764"},{"destination_bucket":"DPD60_89","destination_bucket_id":"4","eligible_pairs_from_origin":"101414","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD1_9","origin_bucket_id":"1","origin_conditional_transition_rate":"0.0000000000000000000","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"0"},{"destination_bucket":"DPD90_PLUS","destination_bucket_id":"5","eligible_pairs_from_origin":"101414","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD1_9","origin_bucket_id":"1","origin_conditional_transition_rate":"0.0000000000000000000","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"0"},{"destination_bucket":"Completed","destination_bucket_id":"6","eligible_pairs_from_origin":"101414","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD1_9","origin_bucket_id":"1","origin_conditional_transition_rate":"0.0737866566746208610","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"7483"},{"destination_bucket":"DPD0","destination_bucket_id":"0","eligible_pairs_from_origin":"47192","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD10_29","origin_bucket_id":"2","origin_conditional_transition_rate":"0.4123368367519918630","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"19459"},{"destination_bucket":"DPD1_9","destination_bucket_id":"1","eligible_pairs_from_origin":"47192","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD10_29","origin_bucket_id":"2","origin_conditional_transition_rate":"0.0080734022715714528","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"381"},{"destination_bucket":"DPD10_29","destination_bucket_id":"2","eligible_pairs_from_origin":"47192","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD10_29","origin_bucket_id":"2","origin_conditional_transition_rate":"0.3791532463129343957","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"17893"},{"destination_bucket":"DPD30_59","destination_bucket_id":"3","eligible_pairs_from_origin":"47192","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD10_29","origin_bucket_id":"2","origin_conditional_transition_rate":"0.0704356670622139346","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"3324"},{"destination_bucket":"DPD60_89","destination_bucket_id":"4","eligible_pairs_from_origin":"47192","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD10_29","origin_bucket_id":"2","origin_conditional_transition_rate":"0.0016740125444990676","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"79"},{"destination_bucket":"DPD90_PLUS","destination_bucket_id":"5","eligible_pairs_from_origin":"47192","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD10_29","origin_bucket_id":"2","origin_conditional_transition_rate":"0.0000000000000000000","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"0"},{"destination_bucket":"Completed","destination_bucket_id":"6","eligible_pairs_from_origin":"47192","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD10_29","origin_bucket_id":"2","origin_conditional_transition_rate":"0.1283268350567892863","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"6056"},{"destination_bucket":"DPD0","destination_bucket_id":"0","eligible_pairs_from_origin":"6755","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD30_59","origin_bucket_id":"3","origin_conditional_transition_rate":"0.1498149518874907476","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"1012"},{"destination_bucket":"DPD1_9","destination_bucket_id":"1","eligible_pairs_from_origin":"6755","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD30_59","origin_bucket_id":"3","origin_conditional_transition_rate":"0.0717986676535899334","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"485"},{"destination_bucket":"DPD10_29","destination_bucket_id":"2","eligible_pairs_from_origin":"6755","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD30_59","origin_bucket_id":"3","origin_conditional_transition_rate":"0.0226498889711324944","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"153"},{"destination_bucket":"DPD30_59","destination_bucket_id":"3","eligible_pairs_from_origin":"6755","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD30_59","origin_bucket_id":"3","origin_conditional_transition_rate":"0.0445595854922279793","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"301"},{"destination_bucket":"DPD60_89","destination_bucket_id":"4","eligible_pairs_from_origin":"6755","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD30_59","origin_bucket_id":"3","origin_conditional_transition_rate":"0.5890451517394522576","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"3979"},{"destination_bucket":"DPD90_PLUS","destination_bucket_id":"5","eligible_pairs_from_origin":"6755","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD30_59","origin_bucket_id":"3","origin_conditional_transition_rate":"0.0105107327905255366","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"71"},{"destination_bucket":"Completed","destination_bucket_id":"6","eligible_pairs_from_origin":"6755","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD30_59","origin_bucket_id":"3","origin_conditional_transition_rate":"0.1116210214655810511","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"754"},{"destination_bucket":"DPD0","destination_bucket_id":"0","eligible_pairs_from_origin":"3990","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD60_89","origin_bucket_id":"4","origin_conditional_transition_rate":"0.0370927318295739348","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"148"},{"destination_bucket":"DPD1_9","destination_bucket_id":"1","eligible_pairs_from_origin":"3990","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD60_89","origin_bucket_id":"4","origin_conditional_transition_rate":"0.0015037593984962406","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"6"},{"destination_bucket":"DPD10_29","destination_bucket_id":"2","eligible_pairs_from_origin":"3990","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD60_89","origin_bucket_id":"4","origin_conditional_transition_rate":"0.0020050125313283208","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"8"},{"destination_bucket":"DPD30_59","destination_bucket_id":"3","eligible_pairs_from_origin":"3990","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD60_89","origin_bucket_id":"4","origin_conditional_transition_rate":"0.0035087719298245614","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"14"},{"destination_bucket":"DPD60_89","destination_bucket_id":"4","eligible_pairs_from_origin":"3990","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD60_89","origin_bucket_id":"4","origin_conditional_transition_rate":"0.0062656641604010025","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"25"},{"destination_bucket":"DPD90_PLUS","destination_bucket_id":"5","eligible_pairs_from_origin":"3990","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD60_89","origin_bucket_id":"4","origin_conditional_transition_rate":"0.8957393483709273183","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"3574"},{"destination_bucket":"Completed","destination_bucket_id":"6","eligible_pairs_from_origin":"3990","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD60_89","origin_bucket_id":"4","origin_conditional_transition_rate":"0.0538847117794486216","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"215"},{"destination_bucket":"DPD0","destination_bucket_id":"0","eligible_pairs_from_origin":"53943","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD90_PLUS","origin_bucket_id":"5","origin_conditional_transition_rate":"0.0281964295645403481","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"1521"},{"destination_bucket":"DPD1_9","destination_bucket_id":"1","eligible_pairs_from_origin":"53943","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD90_PLUS","origin_bucket_id":"5","origin_conditional_transition_rate":"0.0000370761729974232","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"2"},{"destination_bucket":"DPD10_29","destination_bucket_id":"2","eligible_pairs_from_origin":"53943","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD90_PLUS","origin_bucket_id":"5","origin_conditional_transition_rate":"0.0000185380864987116","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"1"},{"destination_bucket":"DPD30_59","destination_bucket_id":"3","eligible_pairs_from_origin":"53943","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD90_PLUS","origin_bucket_id":"5","origin_conditional_transition_rate":"0.0000000000000000000","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"0"},{"destination_bucket":"DPD60_89","destination_bucket_id":"4","eligible_pairs_from_origin":"53943","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD90_PLUS","origin_bucket_id":"5","origin_conditional_transition_rate":"0.0000185380864987116","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"1"},{"destination_bucket":"DPD90_PLUS","destination_bucket_id":"5","eligible_pairs_from_origin":"53943","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD90_PLUS","origin_bucket_id":"5","origin_conditional_transition_rate":"0.9412713419720816417","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"50775"},{"destination_bucket":"Completed","destination_bucket_id":"6","eligible_pairs_from_origin":"53943","grain":"Adjacent loan-month pair","interpretation":"Completed is a separate observed status, not cure; pairs are not unique loans.","metric_id":"M16","origin_bucket":"DPD90_PLUS","origin_bucket_id":"5","origin_conditional_transition_rate":"0.0304580761173831637","release_status":"APPROVED_INTERNAL_DESCRIPTIVE_USE","transition_pairs":"1643"}]},"population":{"applications":"Observed unique previous application records; not necessarily funded/disbursed.","risk":"Linked Active Consumer/Cash loan-month snapshots, primary SK_DPD, per approved Task 04B eligibility."},"portfolio":{"applications":{"approval_rate_decided":0.7810267586418865,"approved":1036781,"canceled":316319,"cancellation_rate_all":0.1893883059296593,"decided_denominator":1327459,"refused":290678,"total":1670214,"unused_offer":26436},"risk":{"active_snapshots":8870124,"thresholds":{"M09":{"count":114929,"name":"DPD10+","rate":0.012956865090048347},"M10":{"count":65716,"name":"DPD30+","rate":0.007408690115267836},"M11":{"count":58707,"name":"DPD60+","rate":0.006618509504489453},"M12":{"count":54621,"name":"DPD90+","rate":0.006157862054690554}}}},"products":[{"applications":747553,"approved":312540,"canceled":268591,"cancellation_rate":0.35929358854823673,"product":"Cash loans","refused":165928,"risk":{"M09":16848,"M09_rate":0.004913281227900368,"M10":3689,"M10_rate":0.001075800952618973,"M11":2713,"M11_rate":0.0007911759242220857,"M12":2397,"M12_rate":0.0006990227387985033,"active_linkage_coverage":0.9220931720739746,"active_linked_ids":288191,"active_snapshots":3429073,"any_pos_linkage_coverage":0.9231554361041787,"any_pos_linked_ids":288523,"approved_base":312540},"unused_offer":494},{"applications":729151,"approved":626470,"canceled":1559,"cancellation_rate":0.002138103081529066,"product":"Consumer loans","refused":75185,"risk":{"M09":98081,"M09_rate":0.018026112969718535,"M10":62027,"M10_rate":0.011399819630435369,"M11":55994,"M11_rate":0.01029102649469744,"M12":52224,"M12_rate":0.00959814565237488,"active_linkage_coverage":0.9719172506265265,"active_linked_ids":608877,"active_snapshots":5441051,"any_pos_linkage_coverage":0.9743164078088337,"any_pos_linked_ids":610380,"approved_base":626470},"unused_offer":25937},{"applications":193164,"approved":97771,"canceled":45854,"cancellation_rate":0.23738377751547907,"product":"Revolving loans","refused":49534,"unused_offer":5},{"applications":346,"approved":0,"canceled":315,"cancellation_rate":0.9104046242774566,"product":"XNA","refused":31,"unused_offer":0}],"release_decision":"docs/task04c_targeted_release_decision.json","release_decision_date":"2026-12-05","release_decision_status":"APPROVED_BY_PROJECT_OWNER","schema_version":"1.0","segments":[{"active_linkage_coverage":0.9540185800732975,"active_linked_ids":22387,"active_snapshots":259729,"any_pos_linkage_coverage":0.9554248700247167,"any_pos_linked_ids":22420,"application_count":40875,"approved_application_base":23466,"approved_count":23466,"canceled_count":2523,"cancellation_rate":0.06172477064220183,"channel":"AP+ (Cash loan)","product":"Cash loans","thresholds":{"M09":{"contribution":0.006377850673024215,"count":733,"lift":0.21781289853350316,"name":"DPD10+","rate":0.00282217234117099},"M10":{"contribution":0.0019173412867490413,"count":126,"lift":0.06548000016857398,"name":"DPD30+","rate":0.0004851210299966504},"M11":{"contribution":0.0012604970446454427,"count":74,"lift":0.043047811710046284,"name":"DPD60+","rate":0.0002849123509504137},"M12":{"contribution":0.0010984786071291262,"count":60,"lift":0.0375146458677415,"name":"DPD90+","rate":0.00023101001428411922}}},{"active_linkage_coverage":0.9545454545454546,"active_linked_ids":21,"active_snapshots":245,"any_pos_linkage_coverage":0.9545454545454546,"any_pos_linked_ids":21,"application_count":27,"approved_application_base":22,"approved_count":22,"canceled_count":0,"cancellation_rate":0,"channel":"Car dealer","product":"Cash loans","thresholds":{"M09":{"contribution":0.00001740204822107562,"count":2,"lift":0.6300339819384496,"name":"DPD10+","rate":0.00816326530612245},"M10":{"contribution":0,"count":0,"lift":0,"name":"DPD30+","rate":0},"M11":{"contribution":0,"count":0,"lift":0,"name":"DPD60+","rate":0},"M12":{"contribution":0,"count":0,"lift":0,"name":"DPD90+","rate":0}}},{"active_linkage_coverage":0.8794402583423035,"active_linked_ids":1634,"active_snapshots":23852,"any_pos_linkage_coverage":0.8826695371367062,"any_pos_linked_ids":1640,"application_count":4756,"approved_application_base":1858,"approved_count":1858,"canceled_count":118,"cancellation_rate":0.0248107653490328,"channel":"Channel of corporate sales","product":"Cash loans","thresholds":{"M09":{"contribution":0.0001566184339896806,"count":18,"lift":0.05824354059090565,"name":"DPD10+","rate":0.0007546536978031192},"M10":{"contribution":0.00004565098301783432,"count":3,"lift":0.016976768408942,"name":"DPD30+","rate":0.00012577561630051988},"M11":{"contribution":0,"count":0,"lift":0,"name":"DPD60+","rate":0},"M12":{"contribution":0,"count":0,"lift":0,"name":"DPD90+","rate":0}}},{"active_linkage_coverage":0.7584037618351656,"active_linked_ids":11935,"active_snapshots":117725,"any_pos_linkage_coverage":0.7621528880981128,"any_pos_linked_ids":11994,"application_count":59987,"approved_application_base":15737,"approved_count":15737,"canceled_count":29890,"cancellation_rate":0.4982746261690033,"channel":"Contact center","product":"Cash loans","thresholds":{"M09":{"contribution":0.0017315037979970243,"count":199,"lift":0.13046212269870083,"name":"DPD10+","rate":0.0016903801231684008},"M10":{"contribution":0.0003347738754641183,"count":22,"lift":0.025223918346377466,"name":"DPD30+","rate":0.00018687619452112974},"M11":{"contribution":0.00011923620692592025,"count":7,"lift":0.008983987604353972,"name":"DPD60+","rate":0.00005946060734763219},"M12":{"contribution":0.000018307976785485435,"count":1,"lift":0.001379435330442788,"name":"DPD90+","rate":0.00000849437247823317}}},{"active_linkage_coverage":0.9630226159318167,"active_linked_ids":28700,"active_snapshots":386380,"any_pos_linkage_coverage":0.9640292597812228,"any_pos_linked_ids":28730,"application_count":42255,"approved_application_base":29802,"approved_count":29802,"canceled_count":866,"cancellation_rate":0.02049461602177257,"channel":"Country-wide","product":"Cash loans","thresholds":{"M09":{"contribution":0.05384193719600797,"count":6188,"lift":1.2360491208882525,"name":"DPD10+","rate":0.016015321704021947},"M10":{"contribution":0.02997747884837787,"count":1970,"lift":0.6881928531303093,"name":"DPD30+","rate":0.005098607588384492},"M11":{"contribution":0.027747968726046297,"count":1629,"lift":0.6370099988305624,"name":"DPD60+","rate":0.004216056731714892},"M12":{"contribution":0.027974588528221746,"count":1528,"lift":0.6422125086554801,"name":"DPD90+","rate":0.00395465603809721}}},{"active_linkage_coverage":0.9246735841263687,"active_linked_ids":219401,"active_snapshots":2593674,"any_pos_linkage_coverage":0.9255249205559817,"any_pos_linked_ids":219603,"application_count":593197,"approved_application_base":237274,"approved_count":237274,"canceled_count":235167,"cancellation_rate":0.3964399685096182,"channel":"Credit and cash offices","product":"Cash loans","thresholds":{"M09":{"contribution":0.08283374953231995,"count":9520,"lift":0.2832837240673346,"name":"DPD10+","rate":0.003670468994946936},"M10":{"contribution":0.023084180412684886,"count":1517,"lift":0.07894575135459819,"name":"DPD30+","rate":0.000584884607703204},"M11":{"contribution":0.016420529068083875,"count":964,"lift":0.056156683137321195,"name":"DPD60+","rate":0.00037167354108496285},"M12":{"contribution":0.014206989985536699,"count":776,"lift":0.04858658522176215,"name":"DPD90+","rate":0.000299189489504078}}},{"active_linkage_coverage":0.9311682016480853,"active_linked_ids":1921,"active_snapshots":22002,"any_pos_linkage_coverage":0.9316529326223946,"any_pos_linked_ids":1922,"application_count":3012,"approved_application_base":2063,"approved_count":2063,"canceled_count":22,"cancellation_rate":0.0073041168658698535,"channel":"Regional / Local","product":"Cash loans","thresholds":{"M09":{"contribution":0.0006612778324008735,"count":76,"lift":0.26659469011212467,"name":"DPD10+","rate":0.0034542314335060447},"M10":{"contribution":0.00013695294905350294,"count":9,"lift":0.05521269158577646,"name":"DPD30+","rate":0.00040905372238887375},"M11":{"contribution":0.00006813497538624014,"count":4,"lift":0.027468670139664482,"name":"DPD60+","rate":0.000181801654395055},"M12":{"contribution":0.000018307976785485435,"count":1,"lift":0.007380875569329025,"name":"DPD90+","rate":0.00004545041359876375}}},{"active_linkage_coverage":0.9456427955133736,"active_linked_ids":2192,"active_snapshots":25466,"any_pos_linkage_coverage":0.9460742018981881,"any_pos_linked_ids":2193,"application_count":3444,"approved_application_base":2318,"approved_count":2318,"canceled_count":5,"cancellation_rate":0.0014518002322880372,"channel":"Stone","product":"Cash loans","thresholds":{"M09":{"contribution":0.0009745147003802347,"count":112,"lift":0.3394355702582082,"name":"DPD10+","rate":0.0043980208905992305},"M10":{"contribution":0.0006391137622496804,"count":42,"lift":0.22261125898300418,"name":"DPD30+","rate":0.0016492578339747114},"M11":{"contribution":0.0005961810346296013,"count":35,"lift":0.20765725687633932,"name":"DPD60+","rate":0.0013743815283122594},"M12":{"contribution":0.0005675472803500485,"count":31,"lift":0.1976837647281746,"name":"DPD90+","rate":0.0012173093536480013}}},{"active_linkage_coverage":0.8288973384030418,"active_linked_ids":218,"active_snapshots":8777,"any_pos_linkage_coverage":0.8288973384030418,"any_pos_linked_ids":218,"application_count":423,"approved_application_base":263,"approved_count":263,"canceled_count":44,"cancellation_rate":0.10401891252955082,"channel":"Car dealer","product":"Consumer loans","thresholds":{"M09":{"contribution":0.00046115427785850397,"count":53,"lift":0.46604712632281925,"name":"DPD10+","rate":0.006038509741369488},"M10":{"contribution":0.00007608497169639053,"count":5,"lift":0.07689223350614952,"name":"DPD30+","rate":0.0005696707303178763},"M11":{"contribution":0,"count":0,"lift":0,"name":"DPD60+","rate":0},"M12":{"contribution":0,"count":0,"lift":0,"name":"DPD90+","rate":0}}},{"active_linkage_coverage":0.9665157167950353,"active_linked_ids":341701,"active_snapshots":3065086,"any_pos_linkage_coverage":0.9696808555774611,"any_pos_linked_ids":342820,"application_count":425328,"approved_application_base":353539,"approved_count":353539,"canceled_count":459,"cancellation_rate":0.0010791671368919986,"channel":"Country-wide","product":"Consumer loans","thresholds":{"M09":{"contribution":0.48107962307163554,"count":55290,"lift":1.3922075630238981,"name":"DPD10+","rate":0.01803864557144563},"M10":{"contribution":0.5179104023373303,"count":34035,"lift":1.4987930157985812,"name":"DPD30+","rate":0.011104093000979419},"M11":{"contribution":0.5219479789462926,"count":30642,"lift":1.510477453096913,"name":"DPD60+","rate":0.00999710937963894},"M12":{"contribution":0.5225462734113253,"count":28542,"lift":1.5122088714301518,"name":"DPD90+","rate":0.00931197362814616}}},{"active_linkage_coverage":0.9739664283493938,"active_linked_ids":87731,"active_snapshots":781485,"any_pos_linkage_coverage":0.9754540610151428,"any_pos_linked_ids":87865,"application_count":99590,"approved_application_base":90076,"approved_count":90076,"canceled_count":59,"cancellation_rate":0.0005924289587307962,"channel":"Regional / Local","product":"Consumer loans","thresholds":{"M09":{"contribution":0.07515944626682561,"count":8638,"lift":0.8530856102907672,"name":"DPD10+","rate":0.01105331516279903},"M10":{"contribution":0.07946314443971027,"count":5222,"lift":0.9019340673335261,"name":"DPD30+","rate":0.00668215000927721},"M11":{"contribution":0.07982012366498033,"count":4686,"lift":0.9059859045326654,"name":"DPD60+","rate":0.005996276320082919},"M12":{"contribution":0.07980447080793102,"count":4359,"lift":0.9058082392121772,"name":"DPD90+","rate":0.005577842185070731}}},{"active_linkage_coverage":0.9815709341044515,"active_linked_ids":179227,"active_snapshots":1585703,"any_pos_linkage_coverage":0.9829401069050123,"any_pos_linked_ids":179477,"application_count":202824,"approved_application_base":182592,"approved_count":182592,"canceled_count":59,"cancellation_rate":0.000290892596536899,"channel":"Stone","product":"Consumer loans","thresholds":{"M09":{"contribution":0.29670492216933936,"count":34100,"lift":1.6597114661777073,"name":"DPD10+","rate":0.02150465755567089},"M10":{"contribution":0.34641487613366606,"count":22765,"lift":1.9377795884539908,"name":"DPD30+","rate":0.014356408482546858},"M11":{"contribution":0.3520193503330097,"count":20666,"lift":1.9691299618233915,"name":"DPD60+","rate":0.01303270536790307},"M12":{"contribution":0.35376503542593507,"count":19323,"lift":1.9788949955271806,"name":"DPD90+","rate":0.01218576240317386}}}],"sensitivity":{"guardrail":"Not lending allocation, policy effect, expected loss, or optimization.","label":"Fixed-rate snapshot-composition arithmetic only","metric_id":"M12","scenarios":[{"change_bps":0,"rate":0.0061578621,"shift_pp":0},{"change_bps":-0.5943,"rate":0.0060984292,"shift_pp":0.5},{"change_bps":-1.1887,"rate":0.0060389963,"shift_pp":1}]},"source_fingerprints":{"task_03_sqlserver_reconciliation.csv":"bd12c8a11c30c12b4425fccedda2e2888fc8fa7578e9c57a2c25f42b2d2249a0","task_04b_dashboard_m16_migration.csv":"49877270cb11c0038092f2c6d7179817e2694ab567ceba885b63dc3dba2482b9","task_04b_segment_dpd.csv":"ba792dad67c79368f63863ee3df2f42a8b3b085a39c69d239b6fef34e3c553b6","task_04b_segment_summary.csv":"0978ccf12afb63ab33c9e551ffc7f43e672d2b1fadf25fa9102861c91cae43d4","task_04c_application_composition_exploratory.csv":"fa91b5b778e9b25b60cdd611718edc5c86ce047c3e5b0d6588ded5f4e4e94ff5","task_04c_markov_conditional_scenario.csv":"69a1be82abf125140508d24f3b44e5a441f04c059f0064b5463df6a07d83c486","task_04c_markov_validation.json":"bff6f36b4eb39b7f59834eaccd36c6150072022c641ef936ac3f2ec43bd969a8","task_04c_reweighting_sensitivity.csv":"10cc159511dd94884b3c7166e9d06dc8959c76ebbf14588d89cbd82daff8ffd9"},"validation":{"checks":[{"check":"R1 and R2 are explicitly approved","status":"PASS"},{"check":"R3-R5 are explicitly approved with restrictions","status":"PASS"},{"check":"targeted release decision is approved","status":"PASS"},{"check":"Task 03 M01-M06 match the pinned accepted application baseline","status":"PASS"},{"check":"M09 approved dictionary condition matches threshold","status":"PASS"},{"check":"M09 approved dictionary denominator is eligible snapshots","status":"PASS"},{"check":"M09 display label matches approved metric name","status":"PASS"},{"check":"M10 approved dictionary condition matches threshold","status":"PASS"},{"check":"M10 approved dictionary denominator is eligible snapshots","status":"PASS"},{"check":"M10 display label matches approved metric name","status":"PASS"},{"check":"M11 approved dictionary condition matches threshold","status":"PASS"},{"check":"M11 approved dictionary denominator is eligible snapshots","status":"PASS"},{"check":"M11 display label matches approved metric name","status":"PASS"},{"check":"M12 approved dictionary condition matches threshold","status":"PASS"},{"check":"M12 approved dictionary denominator is eligible snapshots","status":"PASS"},{"check":"M12 display label matches approved metric name","status":"PASS"},{"check":"M13 is the approved disjoint BR04 bucket distribution","status":"PASS"},{"check":"M01-M06 dictionary denominators retain approved application scopes","status":"PASS"},{"check":"application display fields remain mapped to their approved metric denominators","status":"PASS"},{"check":"dashboard source contains no obsolete DPD1+ M09 label","status":"PASS"},{"check":"R1 product/channel rows reconcile to M01-M06 overall counts","status":"PASS"},{"check":"12 released product/channel risk segments are present","status":"PASS"},{"check":"segment active snapshots reconcile to 8,870,124","status":"PASS"},{"check":"M09-M12 segment counts reconcile to accepted aggregate totals","status":"PASS"},{"check":"M09 denominator reconciles to the accepted Task 03 eligible-snapshot baseline","status":"PASS"},{"check":"M09 numerator is DPD10+ total 114,929","status":"PASS"},{"check":"M09 is nested above M10-M12 in every released segment","status":"PASS"},{"check":"M13 disjoint bucket counts reconcile to the eligible snapshot denominator","status":"PASS"},{"check":"M13 DPD0 count reconciles to accepted evidence","status":"PASS"},{"check":"M13 DPD1-9 count reconciles to accepted evidence","status":"PASS"},{"check":"M13 DPD10-29 count reconciles to accepted evidence","status":"PASS"},{"check":"M13 DPD30-59 count reconciles to accepted evidence","status":"PASS"},{"check":"M13 DPD60-89 count reconciles to accepted evidence","status":"PASS"},{"check":"M13 DPD90+ count reconciles to accepted evidence and M12","status":"PASS"},{"check":"M09 DPD10+ numerator reconciles to M13 DPD10-29 through DPD90+ buckets","status":"PASS"},{"check":"M09 portfolio rate reconciles to numerator and denominator","status":"PASS"},{"check":"R1 application counts mapped to risk segment Cash loans / AP+ (Cash loan)","status":"PASS"},{"check":"R1 application counts mapped to risk segment Cash loans / Car dealer","status":"PASS"},{"check":"R1 application counts mapped to risk segment Cash loans / Channel of corporate sales","status":"PASS"},{"check":"R1 application counts mapped to risk segment Cash loans / Contact center","status":"PASS"},{"check":"R1 application counts mapped to risk segment Cash loans / Country-wide","status":"PASS"},{"check":"R1 application counts mapped to risk segment Cash loans / Credit and cash offices","status":"PASS"},{"check":"R1 application counts mapped to risk segment Cash loans / Regional / Local","status":"PASS"},{"check":"R1 application counts mapped to risk segment Cash loans / Stone","status":"PASS"},{"check":"R1 application counts mapped to risk segment Consumer loans / Car dealer","status":"PASS"},{"check":"R1 application counts mapped to risk segment Consumer loans / Country-wide","status":"PASS"},{"check":"R1 application counts mapped to risk segment Consumer loans / Regional / Local","status":"PASS"},{"check":"R1 application counts mapped to risk segment Consumer loans / Stone","status":"PASS"},{"check":"M16 exact released transition artifact has 42 cells","status":"PASS"},{"check":"M16 origin 0 has complete distribution","status":"PASS"},{"check":"M16 origin 1 has complete distribution","status":"PASS"},{"check":"M16 origin 2 has complete distribution","status":"PASS"},{"check":"M16 origin 3 has complete distribution","status":"PASS"},{"check":"M16 origin 4 has complete distribution","status":"PASS"},{"check":"M16 origin 5 has complete distribution","status":"PASS"},{"check":"R4 step 0 and step 6 endpoints are available","status":"PASS"},{"check":"R5 sensitivity view is bounded to the V25 approved 0-1 pp range","status":"PASS"},{"check":"Task04B M09-M13 segment metrics matches approved fingerprint","status":"PASS"},{"check":"Task04B M16 migration matches approved fingerprint","status":"PASS"},{"check":"Task04C R1-R2 application facts matches approved fingerprint","status":"PASS"},{"check":"Task04C R3 validation matches approved fingerprint","status":"PASS"},{"check":"Task04C R4 scenario matches approved fingerprint","status":"PASS"},{"check":"Task04C R5 sensitivity matches approved fingerprint","status":"PASS"},{"check":"the two excluded Consumer channels reconcile to 986 applications and 938 cancellations","status":"PASS"},{"check":"R1-R5 population facts are bounded by release decision","status":"PASS"}],"status":"PASS"}};
+if (embeddedDashboardData.validation?.status !== "PASS" || embeddedDashboardData.release_decision_status !== "APPROVED_BY_PROJECT_OWNER") {
+  failView("Embedded approved data did not pass its release checks.");
+} else {
+  render(embeddedDashboardData);
+}
+
+</script>
+</body>
+</html>
